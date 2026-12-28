@@ -35,7 +35,7 @@ To execute and save all notebooks automatically, run `python execute_notebooks.p
 
 ## Project layout
 
--`dataset/` is the location for the authorized source CSV (not included in this repository).
+- `dataset/` is the location for the authorized source CSV (not included in this repository).
 - `src/` contains loading, cleaning and the four analyses.
 - `notebooks/` contains one notebook per task.
 - `visualizations/` receives PNG charts and interactive HTML maps.
