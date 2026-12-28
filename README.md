@@ -2,13 +2,21 @@
 
 This project implements four exploratory analyses of restaurant records. It includes reusable Python modules, instructional notebooks, charts, interactive maps and a report generator.
 
-## Dataset required
+## Dataset 
 
-The supplied internship CSV is included at `dataset/restaurant_data.csv`.
-Replace it with another compatible CSV to rerun the analysis. The included
-charts, tables, executed notebooks and report were generated from this file.
+The original internship dataset is not included in this public repository because its redistribution permission has not been confirmed.
 
-The loader checks the actual headers against supported aliases for restaurant name, aggregate rating, votes, cuisines, latitude and longitude. An address or location column is optional. If headers differ, the error lists available columns. Add verified aliases in `src/data_cleaning.py` after inspecting the file.
+The analysis results, generated visualizations, executed Jupyter notebooks and final report are included.
+
+To reproduce the analysis, obtain an authorized copy of the restaurant dataset and place it at:
+
+`dataset/restaurant_data.csv`
+
+Alternatively, provide a custom dataset path:
+
+`python main.py --data path/to/your_dataset.csv`
+
+Please ensure you have permission to use and share any dataset before publishing it.
 
 ## Setup and execution
 
