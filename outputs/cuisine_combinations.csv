@@ -1,0 +1,1340 @@
+combination,restaurants,rated,mean_rating
+north indian,936,492,3.1815040650406505
+"chinese, north indian",616,462,3.1112554112554114
+"mughlai, north indian",395,332,3.2840361445783133
+chinese,354,224,3.227232142857143
+fast food,354,228,3.289035087719298
+"chinese, mughlai, north indian",306,258,3.1073643410852716
+cafe,299,252,3.43015873015873
+bakery,218,130,3.226923076923077
+"bakery, desserts",182,127,3.410236220472441
+"chinese, fast food",159,107,3.0757009345794395
+street food,149,95,3.390526315789474
+"fast food, pizza",142,121,3.030578512396694
+"chinese, north indian, south indian",137,97,3.1453608247422684
+"mithai, street food",134,81,3.1481481481481484
+"fast food, north indian",120,90,3.204444444444444
+"bakery, fast food",117,86,3.281395348837209
+south indian,112,81,3.2777777777777777
+"desserts, ice cream",109,92,3.4347826086956523
+"chinese, continental, north indian",107,95,3.4084210526315792
+mughlai,103,48,3.3562499999999997
+"chinese, fast food, north indian",102,87,3.095402298850575
+"burger, fast food",99,95,3.441052631578947
+ice cream,74,45,3.4377777777777774
+mithai,71,37,3.1216216216216215
+"bakery, desserts, fast food",69,66,3.4727272727272727
+"american, fast food, healthy food, salad",63,61,3.00327868852459
+"beverages, fast food",59,42,3.2952380952380955
+"fast food, north indian, raw meats",57,48,3.1125000000000003
+beverages,54,39,3.4384615384615382
+biryani,54,23,3.282608695652174
+"chinese, thai",54,51,3.5137254901960784
+italian,54,50,3.95
+"north indian, south indian",54,36,3.088888888888889
+desserts,53,40,3.5975
+pizza,53,34,3.4411764705882355
+finger food,49,43,3.276744186046512
+"chinese, south indian",45,33,3.033333333333333
+"fast food, raw meats",45,27,2.988888888888889
+"italian, pizza",43,42,3.738095238095238
+"continental, north indian",41,38,3.5763157894736843
+"fast food, italian, pizza",41,39,3.1076923076923078
+"chinese, continental, italian, north indian",37,37,3.6054054054054054
+mexican,36,34,3.85
+"north indian, street food",34,28,3.2785714285714285
+"biryani, north indian",33,26,3.0576923076923075
+"chinese, italian, north indian",33,29,3.5172413793103448
+"continental, italian, north indian",32,29,3.682758620689655
+american,31,29,3.920689655172414
+"chinese, fast food, north indian, south indian",31,26,3.1076923076923078
+"fast food, street food",27,16,3.2625
+"biryani, mughlai",25,16,3.40625
+"american, fast food",22,22,3.3863636363636362
+"burger, desserts, fast food",22,19,3.6315789473684212
+"cafe, tea",21,19,3.7684210526315787
+continental,21,20,3.745
+"japanese, sushi",20,20,4.0600000000000005
+"asian, chinese, thai",19,19,3.7736842105263158
+"asian, continental, north indian",19,19,3.6
+"bakery, cafe",19,16,3.7375
+"cafe, fast food",19,18,3.638888888888889
+"continental, italian",19,19,3.5842105263157893
+asian,18,15,3.9066666666666667
+"cafe, continental, italian",18,18,4.111111111111111
+"chinese, tibetan",18,14,3.15
+indian,18,18,4.25
+"fast food, italian",17,12,3.483333333333333
+"fast food, north indian, south indian",17,13,3.023076923076923
+japanese,17,16,3.75625
+"american, burger",16,16,4.06875
+"beverages, desserts",16,12,3.641666666666667
+"chinese, mithai, north indian, south indian, street food",16,15,3.0533333333333332
+thai,16,16,4.1
+"american, burger, fast food",15,14,3.3214285714285716
+"chinese, desserts, fast food, mithai, north indian, south indian, street food",15,15,3.48
+healthy food,15,12,3.391666666666667
+"asian, chinese",14,13,3.723076923076923
+"biryani, mughlai, north indian",14,14,3.507142857142857
+"cafe, chinese, north indian",14,14,3.6214285714285714
+"chinese, continental, mughlai, north indian",14,13,3.4538461538461536
+"mithai, north indian, street food",14,9,2.9444444444444446
+seafood,14,14,4.114285714285715
+"cafe, continental",13,12,3.8666666666666667
+"cafe, italian",13,12,3.9333333333333336
+"bakery, chinese, fast food",12,10,3.34
+"cafe, desserts",12,11,3.972727272727273
+"chinese, fast food, italian, north indian",12,12,3.5583333333333336
+"mithai, north indian, south indian, street food",12,11,3.1818181818181817
+"bakery, cafe, desserts",11,11,4.027272727272727
+"chinese, japanese, thai",11,11,3.6727272727272724
+"chinese, north indian, street food",11,9,3.488888888888889
+"fast food, south indian",11,9,3.3666666666666667
+modern indian,11,11,4.345454545454545
+"bengali, north indian",10,7,3.185714285714286
+"chinese, fast food, mughlai, north indian",10,9,2.8666666666666667
+"chinese, fast food, south indian",10,5,2.98
+"continental, healthy food",10,10,3.6399999999999997
+"desserts, fast food",10,8,3.5875
+"desserts, street food",10,8,2.9875
+"mithai, north indian",10,6,3.0500000000000003
+"mithai, south indian, street food",10,6,3.1999999999999997
+"bakery, mithai",9,3,3.033333333333333
+bbq,9,9,3.9777777777777774
+brazilian,9,7,4.242857142857143
+"cafe, chinese, continental, italian",9,9,3.8333333333333335
+"chinese, continental, north indian, thai",9,9,3.5888888888888886
+"chinese, fast food, mithai, north indian, south indian, street food",9,9,3.033333333333333
+"chinese, mithai, north indian, south indian",9,9,2.9444444444444446
+"chinese, mughlai",9,6,3.1666666666666665
+"chinese, mughlai, north indian, south indian",9,9,3.388888888888889
+"fast food, tea",9,6,3.0
+lebanese,9,9,3.522222222222222
+"american, seafood, steak",8,8,3.8375000000000004
+"bakery, italian, pizza",8,8,2.6625
+"beverages, chinese, desserts, fast food, mithai, north indian, south indian, street food",8,7,3.557142857142857
+"beverages, fast food, ice cream",8,4,3.35
+"biryani, hyderabadi",8,7,3.5285714285714285
+"chinese, north indian, thai",8,8,3.625
+"chinese, street food",8,2,3.05
+"european, mediterranean, north indian",8,8,4.5875
+"fast food, mughlai, north indian",8,8,3.1375
+"finger food, italian, north indian",8,8,3.6624999999999996
+"healthy food, salad",8,8,3.7
+"japanese, steak, sushi",8,8,3.725
+kashmiri,8,6,3.3333333333333335
+"american, breakfast",7,7,3.814285714285714
+"asian, continental, italian, north indian",7,7,3.757142857142857
+"bakery, chinese",7,3,3.5
+"cafe, chinese",7,7,3.1999999999999997
+"cafe, chinese, continental, north indian",7,7,3.6142857142857143
+"cafe, chinese, italian",7,6,3.533333333333333
+"cafe, european",7,7,4.057142857142857
+"cafe, italian, pizza",7,7,4.1
+"chinese, finger food, north indian",7,6,3.233333333333333
+"chinese, italian, mexican, north indian",7,7,4.0285714285714285
+"chinese, italian, mughlai, north indian",7,7,3.557142857142857
+"chinese, mithai, north indian, street food",7,7,3.1571428571428575
+"continental, european",7,7,3.7285714285714286
+"continental, european, north indian",7,7,3.3428571428571425
+european,7,6,3.8666666666666667
+"european, north indian",7,7,3.6
+"fast food, mithai",7,2,3.25
+french,7,7,4.185714285714286
+steak,7,7,4.185714285714286
+"american, continental, italian",6,5,3.84
+"american, tex-mex",6,6,3.8333333333333335
+"bar food, brazilian",6,5,4.46
+"biryani, chinese, fast food, north indian",6,6,3.5
+"biryani, hyderabadi, north indian",6,6,3.9166666666666665
+burger,6,6,4.45
+"chinese, continental, fast food, north indian",6,6,3.3166666666666664
+"chinese, seafood, thai",6,6,3.466666666666667
+"european, italian",6,6,3.5500000000000003
+"fast food, mughlai",6,2,3.35
+"healthy food, juices",6,4,3.825
+international,6,6,4.233333333333333
+korean,6,6,3.716666666666667
+maharashtrian,6,6,3.533333333333333
+"mughlai, north indian, south indian",6,4,3.75
+tea,6,1,3.4
+"african, portuguese",5,4,3.925
+"american, continental",5,5,3.9200000000000004
+"american, italian",5,4,3.525
+"american, steak",5,5,3.8200000000000003
+"asian, chinese, japanese, malaysian, thai, vietnamese",5,5,3.5799999999999996
+"asian, chinese, japanese, thai",5,5,4.040000000000001
+"asian, thai",5,5,4.0
+bengali,5,5,3.62
+"beverages, healthy food",5,3,3.5333333333333337
+"cafe, chinese, continental",5,4,3.725
+"cafe, chinese, fast food",5,5,3.3600000000000003
+"cafe, fast food, north indian",5,5,3.5
+"chinese, continental",5,5,3.6799999999999997
+"chinese, fast food, italian",5,5,3.2600000000000002
+"chinese, fast food, north indian, south indian, street food",5,5,2.94
+"chinese, mithai",5,1,2.8
+"chinese, north indian, south indian, street food",5,5,2.8
+"chinese, seafood",5,5,3.56
+"desserts, fast food, ice cream",5,3,3.3333333333333335
+"fast food, north indian, street food",5,4,3.45
+"italian, north indian",5,4,3.8
+"italian, pizza, sandwich",5,5,4.220000000000001
+kerala,5,4,3.625
+"kerala, south indian",5,4,3.5
+"north indian, rajasthani",5,4,3.4499999999999997
+"north indian, south indian, street food",5,4,3.35
+"pizza, sandwich",5,5,4.14
+afghani,4,1,2.9
+"american, asian, continental, north indian",4,4,4.15
+"american, bar food",4,4,4.225
+"american, bbq, steak",4,4,3.825
+"american, burger, sandwich",4,4,3.85
+"american, italian, pizza",4,4,4.175
+"american, mexican",4,4,3.65
+"american, southern",4,4,4.225
+"arabian, lebanese",4,4,3.6
+"asian, continental, mughlai, north indian",4,4,4.0
+"asian, mediterranean, north indian",4,4,3.975
+"asian, north indian",4,4,4.075
+"asian, sushi",4,4,3.75
+"awadhi, mughlai, north indian",4,2,3.5
+"bakery, cafe, fast food",4,2,3.8499999999999996
+"bakery, street food",4,4,3.05
+"beverages, ice cream",4,3,3.5
+"beverages, street food",4,4,3.425
+"biryani, chinese, north indian",4,4,2.875
+breakfast,4,4,3.9
+"burger, chinese, fast food",4,2,3.2
+"burger, seafood, steak",4,4,3.675
+"cafe, chinese, desserts, fast food, italian, tea",4,4,3.925
+"cafe, continental, european, italian",4,4,4.475
+"cafe, continental, fast food, italian",4,3,3.9
+"cafe, continental, italian, mexican",4,4,4.125
+"cafe, continental, italian, north indian",4,4,3.7
+"cafe, continental, north indian",4,3,3.1666666666666665
+"cafe, fast food, italian",4,4,4.075
+"cafe, italian, lebanese",4,4,3.525
+"chettinad, chinese, north indian, seafood, south indian",4,4,3.65
+"chinese, continental, italian, lebanese, mediterranean, thai",4,4,3.725
+"chinese, continental, mexican, north indian",4,4,3.575
+"chinese, european, italian, north indian",4,4,4.05
+"chinese, fast food, mithai, north indian, south indian",4,4,3.0
+"chinese, fast food, north indian, street food",4,3,2.9333333333333336
+"chinese, fast food, thai",4,3,3.733333333333333
+"chinese, italian, mexican, north indian, thai",4,4,3.85
+"chinese, mithai, street food",4,4,3.25
+"continental, fast food, north indian",4,4,3.225
+"continental, finger food, north indian",4,4,3.675
+"continental, italian, mediterranean, north indian",4,4,3.925
+"continental, italian, mexican, north indian",4,4,3.925
+"fast food, mithai, north indian, south indian, street food",4,4,2.725
+"finger food, north indian",4,3,3.466666666666667
+"indian, north indian",4,3,4.733333333333333
+"italian, mediterranean",4,4,4.2
+"japanese, sushi, thai",4,4,3.825
+juices,4,1,3.2
+"kebab, turkish pizza",4,4,4.325
+mediterranean,4,3,4.033333333333334
+"north indian, seafood",4,3,3.9
+rajasthani,4,3,4.133333333333333
+"south indian, street food",4,3,3.4666666666666663
+southern,4,4,3.9749999999999996
+sushi,4,4,3.9
+turkish,4,4,3.4
+"american, bar food, pizza",3,3,4.166666666666667
+"american, breakfast, burger",3,3,4.033333333333333
+"american, burger, mexican, tex-mex",3,3,4.7
+"american, chinese, continental, north indian",3,3,3.6666666666666665
+"american, chinese, italian, north indian",3,2,3.95
+"american, desserts",3,3,4.433333333333334
+"american, european",3,3,4.133333333333334
+"american, italian, mexican",3,3,4.1
+"american, seafood",3,3,3.766666666666667
+"arabian, lebanese, mediterranean, middle eastern",3,3,3.8666666666666667
+"arabian, lebanese, moroccan",3,2,2.25
+"asian, european",3,3,4.066666666666666
+"asian, european, mediterranean, north indian",3,3,3.766666666666666
+"asian, european, north indian",3,3,3.866666666666667
+"asian, fast food, italian, north indian",3,3,4.033333333333333
+"asian, japanese",3,3,3.6
+"assamese, chinese",3,3,3.1999999999999997
+"bakery, beverages, desserts",3,3,3.633333333333333
+"bakery, chinese, italian, mexican",3,2,3.8
+bar food,3,3,4.233333333333333
+"bar food, pizza",3,3,4.033333333333333
+"beverages, cafe",3,2,3.75
+"beverages, desserts, fast food",3,1,4.2
+"beverages, desserts, ice cream",3,2,4.25
+"beverages, fast food, street food",3,2,3.2
+bihari,3,3,3.4333333333333336
+"biryani, fast food, north indian",3,3,2.733333333333333
+"biryani, kerala",3,3,3.5666666666666664
+"biryani, south indian",3,1,4.5
+"breakfast, burger",3,3,3.6666666666666665
+british,3,3,4.366666666666667
+"burger, fast food, pizza",3,1,3.6
+"burmese, chinese, japanese, malaysian, thai",3,3,3.8666666666666667
+"cafe, chinese, fast food, italian",3,3,3.8666666666666667
+"cafe, chinese, italian, north indian",3,3,3.3666666666666667
+"cafe, continental, fast food",3,3,3.6999999999999997
+"cafe, european, italian",3,3,4.133333333333333
+"cafe, italian, north indian",3,3,3.8000000000000003
+"chinese, continental, fast food, mexican",3,3,3.3333333333333335
+"chinese, continental, finger food, italian, north indian",3,3,3.4333333333333336
+"chinese, continental, italian",3,3,3.766666666666666
+"chinese, continental, north indian, south indian",3,2,3.6
+"chinese, italian",3,0,
+"chinese, japanese",3,3,3.4
+"chinese, japanese, seafood",3,3,2.8333333333333335
+"chinese, japanese, thai, tibetan",3,3,3.533333333333333
+"chinese, mediterranean, north indian",3,3,4.266666666666667
+"chinese, mughlai, north indian, seafood",3,3,3.1999999999999997
+"chinese, north indian, raw meats",3,2,3.05
+"chinese, north indian, tibetan",3,0,
+"chinese, sushi, thai",3,3,4.033333333333333
+"continental, fast food",3,3,3.266666666666667
+"continental, fast food, italian",3,1,4.2
+"continental, finger food, italian",3,3,3.5666666666666664
+"continental, italian, mexican",3,3,3.8000000000000003
+"continental, mughlai, north indian",3,2,3.1
+"european, italian, mediterranean",3,3,4.166666666666667
+"fast food, mexican",3,3,3.8666666666666667
+"fast food, turkish",3,3,3.8000000000000003
+filipino,3,3,4.5
+german,3,3,4.166666666666667
+gujarati,3,3,3.8333333333333335
+"hawaiian, seafood, steak",3,3,4.333333333333333
+"hyderabadi, north indian",3,3,3.3000000000000003
+"indian, pakistani",3,3,3.9333333333333336
+"indian, street food",3,3,3.966666666666667
+"indonesian, sunda",3,3,4.9
+"iranian, parsi",3,3,4.066666666666666
+"italian, mediterranean, pizza",3,3,4.133333333333333
+"italian, mexican",3,2,3.3
+"japanese, korean",3,3,4.1000000000000005
+lucknowi,3,2,3.6
+"mughlai, north indian, seafood",3,1,4.1
+naga,3,3,3.6
+nepalese,3,1,4.0
+"nepalese, tibetan",3,2,3.6500000000000004
+"north indian, raw meats",3,1,2.6
+raw meats,3,0,
+"spanish, tapas",3,3,4.066666666666666
+"afghani, north indian",2,1,2.6
+"american, asian, mediterranean",2,2,3.6500000000000004
+"american, bakery, continental, italian",2,2,3.8
+"american, bbq",2,2,3.8
+"american, bbq, burger",2,2,3.85
+"american, bbq, southern",2,2,3.95
+"american, burger, continental",2,2,4.05
+"american, burger, grill",2,2,4.5
+"american, burger, mexican",2,2,3.9
+"american, cafe",2,2,4.4
+"american, cafe, chinese, italian, north indian",2,2,3.7
+"american, cafe, continental, italian, north indian, seafood",2,2,4.0
+"american, cafe, italian",2,2,3.8
+"american, chinese, north indian",2,2,3.3
+"american, continental, italian, mexican, north indian",2,2,4.0
+"american, continental, italian, north indian",2,2,3.4
+"american, european, mediterranean, north indian",2,2,4.15
+"american, european, street food",2,1,3.7
+"american, fast food, italian",2,2,3.6500000000000004
+"american, italian, mexican, north indian, tex-mex",2,2,2.5999999999999996
+"american, italian, seafood",2,2,3.8499999999999996
+"arabian, middle eastern",2,2,4.2
+"asian, chinese, continental, mediterranean, north indian",2,2,3.8
+"asian, chinese, continental, mughlai, north indian",2,2,3.8000000000000003
+"asian, chinese, japanese, korean",2,2,3.8
+"asian, chinese, seafood",2,2,4.05
+"asian, continental",2,2,3.85
+"asian, italian, japanese, thai",2,2,3.65
+"asian, japanese, sushi",2,2,4.05
+"asian, vietnamese",2,2,3.9
+"awadhi, lucknowi, mughlai",2,2,3.1
+"awadhi, north indian",2,0,
+"bakery, beverages, fast food",2,2,3.5
+"bakery, cafe, italian",2,2,4.25
+"bakery, chinese, desserts, fast food",2,2,3.4000000000000004
+"bakery, chinese, north indian",2,1,2.2
+"bakery, fast food, mithai",2,2,3.0999999999999996
+"bakery, fast food, pizza",2,1,3.1
+"bakery, north indian, south indian, street food",2,2,4.25
+"bar food, burger",2,2,3.95
+"bbq, burger, seafood",2,2,3.6999999999999997
+"bengali, biryani, mughlai, north indian",2,2,3.6
+"bengali, chinese, north indian",2,2,3.7
+"bengali, seafood",2,2,4.1
+"beverages, chinese",2,2,3.35
+"beverages, chinese, fast food, mithai, north indian, south indian, street food",2,2,3.2
+"beverages, fast food, north indian",2,1,3.8
+"beverages, juices",2,2,3.3
+"beverages, salad",2,2,4.3
+"breakfast, coffee and tea",2,2,3.7
+"breakfast, sandwich",2,2,4.4
+"british, cafe",2,2,3.75
+"british, contemporary",2,2,4.3
+"burger, cafe",2,2,4.55
+"burger, grill",2,2,4.05
+"burger, pizza, sandwich",2,2,3.55
+"burmese, continental, mughlai, north indian",2,2,4.3
+"cafe, chinese, continental, italian, north indian",2,2,3.9000000000000004
+"cafe, chinese, fast food, italian, north indian",2,2,3.5
+"cafe, chinese, italian, mexican, north indian",2,2,3.55
+"cafe, continental, desserts, italian",2,2,4.15
+"cafe, continental, healthy food",2,2,3.8
+"cafe, continental, italian, mexican, north indian",2,2,3.8499999999999996
+"cafe, desserts, fast food",2,2,3.5999999999999996
+"cafe, desserts, italian",2,2,3.9
+"cafe, fast food, italian, mexican",2,2,3.8499999999999996
+"cafe, fast food, street food",2,2,3.95
+"cafe, mexican",2,1,4.2
+"cafe, north indian",2,2,3.7
+"cajun, sandwich, seafood",2,2,4.65
+"chettinad, south indian",2,2,3.5
+"chinese, continental, finger food, italian",2,2,3.95
+"chinese, continental, finger food, north indian",2,2,3.45
+"chinese, continental, healthy food, north indian",2,2,3.45
+"chinese, continental, italian, lebanese, north indian",2,2,3.75
+"chinese, continental, italian, mexican, north indian",2,2,3.8499999999999996
+"chinese, continental, italian, mughlai, north indian, thai",2,2,3.8
+"chinese, continental, mughlai, north indian, thai",2,2,3.8499999999999996
+"chinese, continental, north indian, seafood",2,2,3.8499999999999996
+"chinese, continental, thai",2,2,3.65
+"chinese, desserts, fast food, north indian",2,2,2.8499999999999996
+"chinese, dim sum",2,2,4.75
+"chinese, european, north indian",2,2,2.8
+"chinese, fast food, mithai, north indian",2,2,2.8
+"chinese, fast food, mithai, south indian",2,2,2.8499999999999996
+"chinese, fast food, pizza",2,1,3.4
+"chinese, finger food, italian, north indian",2,2,3.5999999999999996
+"chinese, indian, north indian",2,2,4.15
+"chinese, italian, lebanese, mexican, north indian",2,2,4.0
+"chinese, italian, mexican",2,2,3.4
+"chinese, italian, north indian, south indian",2,1,3.9
+"chinese, italian, north indian, thai",2,1,3.4
+"chinese, mithai, north indian",2,1,2.9
+"chinese, mithai, south indian, street food",2,1,3.3
+"chinese, naga",2,2,3.4000000000000004
+"chinese, north indian, seafood",2,2,3.0999999999999996
+"chinese, pizza",2,2,4.15
+"chinese, south indian, street food",2,1,2.7
+"coffee and tea, sandwich",2,2,3.5999999999999996
+"continental, european, finger food, north indian",2,2,4.05
+"continental, finger food, italian, north indian",2,2,3.75
+"continental, french, north indian",2,2,3.65
+"continental, goan, north indian",2,2,4.25
+"continental, goan, north indian, seafood",2,2,4.5
+"continental, healthy food, italian, juices, salad",2,2,4.05
+"continental, healthy food, juices, salad",2,2,3.55
+"continental, indian",2,2,4.85
+"continental, italian, lebanese, mexican",2,2,3.9499999999999997
+"continental, italian, mediterranean",2,2,3.75
+"continental, italian, mediterranean, north indian, spanish",2,2,3.55
+"continental, italian, mughlai, north indian",2,2,4.25
+"continental, mediterranean, north indian",2,2,3.4000000000000004
+"continental, north indian, seafood",2,2,3.3499999999999996
+"continental, north indian, south indian",2,1,3.8
+"continental, north indian, thai",2,2,3.95
+"curry, indian",2,2,4.3
+"desserts, european",2,2,4.2
+"desserts, fast food, ice cream, north indian",2,2,2.75
+"desserts, ice cream, pizza",2,1,3.5
+"desserts, juices",2,2,4.0
+"desserts, kebab, turkish pizza",2,2,4.300000000000001
+"desserts, sandwich",2,2,4.050000000000001
+drinks only,2,1,3.5
+"european, italian, north indian",2,2,4.1
+"fast food, healthy food",2,2,3.8
+"fast food, italian, north indian",2,2,3.35
+"fast food, mithai, street food",2,1,2.8
+"fast food, south indian, street food",2,2,3.75
+"filipino, mexican",2,2,4.85
+"french, italian",2,2,3.9499999999999997
+goan,2,2,3.25
+"gujarati, rajasthani",2,2,3.25
+hyderabadi,2,2,2.85
+"indian, middle eastern",2,2,3.5
+"indian, south indian",2,2,3.7
+"italian, mexican, north indian",2,2,3.5
+"italian, seafood",2,2,3.95
+"japanese, seafood, sushi",2,2,4.300000000000001
+"kashmiri, mughlai, north indian",2,2,3.05
+"kashmiri, north indian",2,2,3.05
+kebab,2,2,4.55
+"kiwi, seafood",2,2,4.449999999999999
+latin american,2,2,4.3
+"latin american, mexican, southwestern",2,2,4.4
+"lucknowi, mughlai",2,2,3.5500000000000003
+"maharashtrian, north indian",2,2,3.7
+malaysian,2,2,4.2
+"mediterranean, middle eastern, north indian",2,2,3.4000000000000004
+"mediterranean, seafood",2,2,4.050000000000001
+"mithai, north indian, south indian",2,1,3.7
+modern australian,2,2,2.9000000000000004
+"modern indian, north indian",2,2,4.35
+"mughlai, street food",2,2,3.85
+north eastern,2,1,3.7
+oriya,2,2,3.25
+pakistani,2,2,4.0
+parsi,2,2,3.95
+restaurant cafe,2,2,3.85
+"seafood, sushi",2,2,4.15
+"seafood, western",2,2,3.7
+south american,2,2,3.5
+"street food, taiwanese",2,2,4.65
+tapas,2,2,4.4
+tibetan,2,0,
+vietnamese,2,2,4.05
+"afghani, arabian, north indian, pakistani",1,0,
+"afghani, chinese, indian, pakistani",1,1,4.1
+"afghani, chinese, mughlai",1,0,
+"afghani, curry, indian, pakistani",1,1,3.9
+"afghani, fast food, north indian",1,1,3.0
+"afghani, hyderabadi, indian, pakistani",1,1,4.0
+"afghani, mughlai",1,1,2.8
+"afghani, mughlai, north indian",1,1,4.3
+african,1,1,4.7
+"african, lebanese, portuguese",1,1,4.0
+"african, seafood, sushi",1,1,3.8
+"american, argentine",1,1,4.5
+"american, armenian, cafe, continental, fast food",1,1,3.9
+"american, asian, biryani, north indian",1,1,4.7
+"american, asian, burger",1,1,4.6
+"american, asian, continental, italian, north indian",1,1,3.7
+"american, asian, european, italian, lebanese, mexican, north indian",1,1,4.0
+"american, asian, european, north indian",1,1,3.7
+"american, asian, european, seafood",1,1,4.6
+"american, asian, italian, north indian",1,1,4.4
+"american, asian, italian, seafood",1,1,4.5
+"american, asian, mexican, north indian, south indian",1,1,3.3
+"american, bakery, burger, deli, italian, pizza, sandwich",1,1,3.8
+"american, bakery, burger, european, fusion",1,1,3.8
+"american, bakery, cafe, desserts, italian",1,1,3.7
+"american, bakery, cafe, italian",1,1,4.4
+"american, bar food, bbq",1,0,
+"american, bar food, sandwich",1,1,3.7
+"american, bbq, sandwich",1,1,4.9
+"american, bbq, seafood",1,1,3.3
+"american, beverages, burger",1,1,3.8
+"american, beverages, fast food, steak",1,1,4.2
+"american, breakfast, desserts",1,1,4.3
+"american, breakfast, diner",1,1,3.4
+"american, breakfast, greek",1,1,4.0
+"american, breakfast, hawaiian",1,1,4.2
+"american, breakfast, vegetarian",1,1,4.4
+"american, british, continental",1,1,4.0
+"american, british, continental, italian, japanese, mexican",1,1,3.9
+"american, burger, cafe",1,1,4.7
+"american, burger, cafe, pizza",1,1,3.7
+"american, burger, cajun",1,1,3.8
+"american, burger, continental, mexican, pizza, tex-mex",1,1,4.1
+"american, burger, fast food, italian, pizza",1,1,4.5
+"american, burger, finger food, german, street food",1,1,4.4
+"american, burger, healthy food, salad",1,1,3.4
+"american, cafe, chinese, continental, italian, mexican",1,1,4.7
+"american, cafe, chinese, continental, italian, north indian",1,1,4.7
+"american, cafe, continental",1,1,4.1
+"american, cafe, continental, italian",1,1,4.1
+"american, cafe, continental, italian, lebanese, mexican",1,1,4.3
+"american, cafe, continental, nepalese",1,1,3.6
+"american, cafe, continental, sri lankan",1,1,4.0
+"american, cafe, fast food",1,1,3.8
+"american, cafe, filipino, italian",1,1,3.6
+"american, cafe, italian, mexican, thai",1,1,3.8
+"american, cafe, tea",1,1,3.1
+"american, cajun, seafood",1,1,4.6
+"american, caribbean, seafood",1,1,4.9
+"american, chinese, continental, fast food, italian, mexican",1,1,3.9
+"american, chinese, continental, italian, north indian",1,1,3.6
+"american, chinese, italian",1,1,4.1
+"american, chinese, italian, lebanese, north indian",1,1,3.6
+"american, chinese, italian, middle eastern, north indian",1,1,4.2
+"american, chinese, sushi",1,1,3.7
+"american, coffee and tea",1,1,4.9
+"american, continental, european, mediterranean, north indian",1,1,4.2
+"american, continental, fast food",1,1,3.9
+"american, continental, finger food, italian, north indian",1,1,4.6
+"american, continental, italian, mediterranean",1,1,3.8
+"american, continental, north indian",1,1,3.6
+"american, continental, north indian, tex-mex",1,1,3.5
+"american, continental, north indian, thai",1,1,3.8
+"american, continental, seafood",1,1,4.2
+"american, desserts, diner",1,1,3.9
+"american, desserts, fast food",1,1,4.0
+"american, desserts, fast food, steak",1,1,3.3
+"american, desserts, ice cream",1,1,4.2
+"american, desserts, steak",1,1,4.7
+"american, diner, southern",1,1,4.3
+"american, european, italian, north indian, thai",1,1,4.2
+"american, european, north indian",1,1,3.5
+"american, european, sandwich",1,1,4.2
+"american, fast food, japanese, north indian",1,1,3.5
+"american, finger food",1,1,3.3
+"american, finger food, mexican",1,1,4.2
+"american, french",1,1,3.7
+"american, goan, portuguese",1,1,3.8
+"american, greek",1,1,3.7
+"american, greek, seafood",1,1,4.0
+"american, grill",1,1,4.0
+"american, hawaiian",1,1,4.5
+"american, healthy food, mexican",1,1,4.9
+"american, indonesian, italian, mexican, spanish, thai, vietnamese",1,1,4.3
+"american, international, southwestern",1,1,3.6
+"american, international, sushi",1,1,3.8
+"american, italian, japanese, seafood, thai",1,1,3.5
+"american, italian, lebanese",1,1,4.3
+"american, italian, mediterranean",1,1,4.3
+"american, italian, mediterranean, mexican",1,1,4.2
+"american, italian, mughlai, north indian",1,1,3.5
+"american, italian, north indian",1,1,2.8
+"american, japanese, mediterranean, seafood",1,1,4.7
+"american, japanese, singaporean",1,1,3.2
+"american, japanese, sushi",1,1,4.6
+"american, mediterranean, mexican, north indian",1,1,4.1
+"american, mediterranean, seafood",1,1,3.7
+"american, mexican, seafood",1,1,4.0
+"american, mexican, tex-mex",1,1,4.5
+"american, pizza",1,1,3.7
+"american, salad, sandwich",1,1,4.7
+"american, sandwich, seafood",1,1,4.4
+"american, sandwich, tea",1,1,4.9
+"american, seafood, southern",1,1,4.4
+"american, seafood, sushi",1,1,4.0
+"american, southern, southwestern",1,1,4.5
+"american, tapas",1,1,4.1
+andhra,1,1,3.4
+"andhra, asian, continental, goan, seafood",1,1,3.8
+"andhra, bengali, chettinad, chinese, mughlai, north indian",1,1,4.1
+"andhra, biryani",1,1,4.0
+"andhra, biryani, chinese, north indian, seafood",1,1,3.6
+"andhra, chinese, north indian",1,1,3.5
+"andhra, continental, goan, kerala, seafood, thai",1,1,4.2
+"andhra, goan, hyderabadi, seafood, south indian",1,1,4.2
+"andhra, mughlai, north indian",1,1,3.7
+"andhra, south indian",1,1,4.2
+arabian,1,1,3.7
+"arabian, asian, continental, mediterranean, north indian",1,1,4.6
+"arabian, asian, mediterranean, north indian",1,1,4.6
+"arabian, bakery, desserts, european, japanese",1,1,3.9
+"arabian, bakery, middle eastern",1,1,4.2
+"arabian, chinese, continental, north indian, thai",1,1,4.3
+"arabian, chinese, north indian",1,1,3.8
+"arabian, lebanese, mediterranean",1,1,3.5
+"arabian, lebanese, mediterranean, mughlai, north indian",1,1,4.0
+"arabian, lebanese, middle eastern",1,1,4.0
+"arabian, lebanese, moroccan, turkish",1,0,
+"arabian, lebanese, north indian, persian",1,1,4.6
+"arabian, mexican",1,1,3.5
+"arabian, middle eastern, turkish",1,1,4.3
+"arabian, north indian",1,1,2.9
+"argentine, desserts, latin american",1,1,4.1
+"armenian, fast food, mughlai",1,0,
+"armenian, mughlai, north indian",1,0,
+"asian fusion, cafe",1,1,4.2
+"asian, asian fusion, filipino, fusion, malaysian, pub food, thai",1,1,3.5
+"asian, bakery",1,1,2.8
+"asian, breakfast, hawaiian",1,1,4.2
+"asian, bubble tea, vegetarian, vietnamese",1,1,4.4
+"asian, burger, continental, italian, mediterranean",1,1,3.8
+"asian, burmese",1,1,4.6
+"asian, burmese, chinese, indonesian, malaysian, thai",1,1,3.8
+"asian, burmese, chinese, japanese, malaysian, thai",1,1,4.1
+"asian, cafe, continental, healthy food, italian",1,1,3.7
+"asian, cafe, fast food, italian",1,1,2.8
+"asian, cafe, italian, north indian",1,1,4.2
+"asian, cafe, western",1,1,4.2
+"asian, chinese, continental, european, italian, north indian",1,1,4.1
+"asian, chinese, continental, european, north indian",1,1,3.9
+"asian, chinese, continental, mediterranean",1,1,3.9
+"asian, chinese, continental, north indian",1,1,4.1
+"asian, chinese, continental, north indian, south indian, thai",1,1,4.2
+"asian, chinese, continental, north indian, thai",1,1,3.6
+"asian, chinese, european, mediterranean, north indian, pizza",1,1,3.8
+"asian, chinese, fast food, italian, japanese, north indian",1,1,2.9
+"asian, chinese, indonesian, korean, malaysian, thai, vietnamese",1,1,3.8
+"asian, chinese, japanese",1,1,4.2
+"asian, chinese, japanese, korean, seafood, thai",1,1,3.9
+"asian, chinese, japanese, korean, thai",1,1,4.1
+"asian, chinese, japanese, seafood, thai, vietnamese",1,1,3.9
+"asian, chinese, malaysian, thai",1,1,3.8
+"asian, chinese, mediterranean, north indian",1,1,4.4
+"asian, chinese, north indian",1,1,3.8
+"asian, chinese, north indian, thai",1,1,3.1
+"asian, chinese, thai, vietnamese",1,1,4.2
+"asian, chinese, tibetan",1,1,4.1
+"asian, chinese, vegetarian",1,1,3.9
+"asian, continental, european, italian, north indian, pizza",1,1,4.1
+"asian, continental, european, north indian",1,1,4.0
+"asian, continental, fast food",1,1,4.5
+"asian, continental, fast food, italian",1,1,3.8
+"asian, continental, fast food, north indian",1,1,3.6
+"asian, continental, indian, italian",1,1,4.7
+"asian, continental, italian, mediterranean",1,1,4.1
+"asian, continental, italian, mexican, north indian",1,1,3.3
+"asian, continental, italian, pizza",1,1,4.6
+"asian, continental, mediterranean, north indian",1,1,3.9
+"asian, continental, middle eastern",1,1,4.8
+"asian, continental, modern indian",1,1,4.0
+"asian, continental, north indian, seafood",1,1,3.6
+"asian, continental, north indian, south indian",1,1,3.6
+"asian, continental, seafood",1,1,3.8
+"asian, continental, sushi",1,1,4.2
+"asian, desserts, durban, indian, international",1,1,4.3
+"asian, desserts, european, finger food, mediterranean, modern indian",1,1,4.1
+"asian, european, filipino, seafood",1,1,4.2
+"asian, european, indian",1,1,4.9
+"asian, european, seafood",1,1,4.2
+"asian, fast food, mediterranean, north indian",1,1,4.3
+"asian, filipino, indian, seafood",1,1,4.4
+"asian, filipino, japanese",1,1,4.5
+"asian, grill, seafood, sushi",1,1,3.8
+"asian, indian",1,1,4.4
+"asian, indonesian, western",1,1,4.6
+"asian, italian, kerala, north indian, parsi",1,1,4.4
+"asian, italian, mexican, north indian",1,1,3.8
+"asian, italian, north indian",1,1,4.0
+"asian, italian, north indian, south indian",1,1,4.1
+"asian, japanese, north indian",1,1,2.9
+"asian, japanese, seafood, sushi",1,1,4.0
+"asian, latin american, vegetarian",1,1,4.4
+"asian, modern indian",1,1,3.9
+"asian, mughlai, north indian",1,0,
+"asian, north indian, rajasthani",1,1,4.0
+"asian, seafood",1,1,4.1
+"asian, seafood, sushi",1,1,4.5
+"asian, sushi, tapas",1,1,4.3
+"asian, sushi, thai",1,1,4.1
+"asian, sushi, vegetarian",1,1,3.6
+"asian, thai, vegetarian",1,1,4.0
+"asian, vegetarian, vietnamese",1,1,3.8
+assamese,1,0,
+australian,1,1,4.1
+"australian, cafe",1,1,3.7
+"australian, coffee and tea, tapas",1,1,3.6
+"australian, german, singaporean",1,1,3.1
+"australian, modern australian",1,1,4.4
+awadhi,1,0,
+"awadhi, hyderabadi",1,1,4.1
+"awadhi, mughlai",1,0,
+"bakery, bengali, desserts, north indian, south indian",1,1,3.5
+"bakery, beverages",1,1,3.4
+"bakery, beverages, chinese, desserts, fast food, street food",1,1,3.4
+"bakery, beverages, desserts, fast food",1,1,4.2
+"bakery, beverages, north indian, south indian",1,0,
+"bakery, brazilian, sandwich",1,1,4.4
+"bakery, burger, chinese, fast food",1,1,3.0
+"bakery, burger, continental, desserts, fast food, pizza",1,1,3.6
+"bakery, burger, continental, desserts, pizza",1,1,3.6
+"bakery, burger, desserts, fast food, finger food, pizza",1,1,3.4
+"bakery, cafe, chinese, continental, desserts, finger food, italian, north indian",1,1,3.8
+"bakery, cafe, chinese, continental, italian, mughlai, north indian, pizza",1,1,3.4
+"bakery, cafe, continental, desserts",1,1,4.3
+"bakery, cafe, continental, italian",1,1,4.4
+"bakery, cafe, continental, italian, mexican",1,1,4.4
+"bakery, cafe, deli, european, italian, pizza",1,1,3.9
+"bakery, cafe, desserts, fast food",1,1,3.9
+"bakery, cafe, desserts, healthy food, italian",1,1,3.8
+"bakery, cafe, desserts, patisserie",1,1,4.4
+"bakery, cafe, european, italian",1,1,4.1
+"bakery, cafe, french, italian",1,1,3.2
+"bakery, cafe, italian, mexican",1,1,4.1
+"bakery, cafe, north indian, south indian",1,1,3.5
+"bakery, cafe, parsi",1,1,4.1
+"bakery, cafe, tea, vegetarian",1,1,4.0
+"bakery, chinese, continental, fast food, italian",1,1,2.9
+"bakery, chinese, continental, italian",1,1,4.2
+"bakery, chinese, fast food, mithai, north indian, south indian",1,0,
+"bakery, chinese, fast food, north indian, south indian",1,1,3.2
+"bakery, chinese, healthy food, north indian, south indian",1,0,
+"bakery, chinese, indian, kerala",1,1,4.0
+"bakery, chinese, mithai, north indian, south indian",1,1,3.3
+"bakery, chinese, mithai, north indian, south indian, street food",1,0,
+"bakery, chinese, mithai, south indian, street food",1,1,3.0
+"bakery, chinese, mughlai, north indian",1,1,3.7
+"bakery, chinese, naga, tibetan",1,1,3.0
+"bakery, chinese, north indian, south indian",1,1,2.9
+"bakery, continental, fast food, italian",1,1,3.2
+"bakery, continental, italian",1,1,4.9
+"bakery, desserts, fast food, mithai",1,0,
+"bakery, desserts, fast food, north indian",1,1,3.5
+"bakery, desserts, healthy food",1,0,
+"bakery, desserts, ice cream",1,1,3.4
+"bakery, desserts, western",1,1,4.6
+"bakery, fast food, italian, lebanese",1,1,3.6
+"bakery, fast food, north indian",1,1,3.1
+"bakery, fast food, street food",1,1,2.9
+"bakery, french",1,1,4.1
+"bakery, healthy food",1,0,
+"bakery, ice cream",1,0,
+"bakery, italian, north indian, south indian",1,0,
+"bakery, mithai, north indian",1,0,
+"bakery, mithai, street food",1,1,2.8
+"bakery, north indian",1,0,
+"bakery, pizza",1,0,
+"bar food, beverages, brazilian",1,1,4.6
+"bar food, beverages, fast food",1,1,4.5
+"bar food, brazilian, seafood",1,1,4.0
+"bar food, british, sandwich",1,1,4.1
+"bar food, burger, desserts",1,1,4.5
+"bar food, burger, southern",1,1,3.8
+"bar food, burger, steak",1,1,4.9
+"bar food, burger, vegetarian",1,1,3.8
+"bar food, desserts",1,1,4.7
+"bar food, modern australian",1,1,3.8
+"bar food, pizza, sandwich",1,1,3.7
+"bar food, sandwich, seafood",1,1,4.0
+"bar food, seafood, tapas",1,1,3.8
+"bar food, seafood, vegetarian",1,1,4.1
+"bar food, steak",1,1,3.5
+"bar food, steak, tapas",1,1,3.5
+"bbq, brazilian, grill",1,1,4.3
+"bbq, breakfast, southern",1,1,4.9
+"bbq, burger, desserts",1,1,4.5
+"bbq, cafe, cajun, chinese, mughlai",1,1,3.6
+"bbq, cajun, caribbean",1,1,4.5
+"bbq, caribbean, seafood",1,1,4.6
+"bbq, sandwich",1,1,4.1
+"bbq, southern",1,1,4.0
+"bbq, steak",1,1,4.4
+"belgian, beverages, contemporary, desserts, finger food, healthy food, international, seafood",1,1,4.2
+"belgian, cafe",1,1,3.9
+"bengali, chinese",1,0,
+"bengali, chinese, fast food",1,1,3.3
+"bengali, continental, mughlai, north indian",1,1,2.7
+"bengali, fast food",1,1,3.2
+"bengali, mughlai, north indian, south indian",1,1,3.9
+"bengali, north indian, seafood",1,1,3.3
+"beverages, brazilian, french",1,1,4.6
+"beverages, burger, chinese, continental, healthy food, italian, north indian, salad",1,1,3.1
+"beverages, burger, continental, healthy food, italian, mediterranean, north indian",1,1,4.5
+"beverages, burger, desserts, fast food",1,1,4.0
+"beverages, cafe, chinese, continental, desserts, italian",1,1,3.2
+"beverages, cafe, continental, desserts, ice cream, italian",1,1,3.9
+"beverages, cafe, continental, european",1,1,3.6
+"beverages, cafe, desserts",1,1,3.7
+"beverages, cafe, desserts, healthy food, south african, spanish, tapas",1,1,4.5
+"beverages, cafe, desserts, pizza",1,1,4.0
+"beverages, cafe, fast food",1,1,3.8
+"beverages, chinese, continental, desserts, mexican, north indian, rajasthani",1,1,4.0
+"beverages, chinese, mexican, north indian",1,1,3.8
+"beverages, coffee and tea, desserts",1,1,3.7
+"beverages, continental, desserts, grill, ice cream, international, seafood, south african",1,1,4.5
+"beverages, continental, healthy food, italian, juices, lebanese, salad",1,1,4.0
+"beverages, continental, pizza",1,1,3.3
+"beverages, desserts, fast food, ice cream",1,1,2.6
+"beverages, desserts, fast food, italian",1,1,3.3
+"beverages, desserts, grill, italian, pizza, seafood",1,1,4.4
+"beverages, desserts, italian, pizza",1,1,4.3
+"beverages, desserts, juices",1,1,3.7
+"beverages, desserts, korean",1,1,3.9
+"beverages, desserts, south indian",1,1,3.7
+"beverages, fast food, italian",1,1,3.5
+"beverages, fast food, juices",1,1,3.0
+"beverages, fast food, tea",1,0,
+"beverages, healthy food, italian, juices",1,1,3.7
+"beverages, healthy food, juices",1,1,4.3
+"beverages, healthy food, north indian",1,1,3.7
+"beverages, international",1,1,4.8
+"beverages, mithai",1,1,3.4
+"beverages, north indian",1,1,2.7
+"beverages, north indian, street food",1,1,3.8
+"bihari, fast food, north indian",1,1,3.1
+"bihari, lucknowi, north indian",1,1,4.0
+"bihari, north indian, south indian",1,1,4.5
+"biryani, burger, pizza",1,1,4.3
+"biryani, chinese, continental, north indian",1,1,3.6
+"biryani, chinese, continental, north indian, seafood",1,1,3.6
+"biryani, chinese, fast food, mughlai, north indian",1,1,3.8
+"biryani, chinese, kerala, south indian",1,1,3.5
+"biryani, chinese, mughlai, north indian",1,1,4.6
+"biryani, chinese, north indian, seafood",1,1,4.2
+"biryani, fast food",1,1,4.0
+"biryani, fast food, healthy food, pizza",1,0,
+"biryani, indian, mughlai, north indian",1,1,4.0
+"biryani, indian, mughlai, south indian",1,1,4.1
+"biryani, lucknowi",1,1,3.1
+"biryani, lucknowi, north indian",1,1,3.4
+"brazilian, cafe",1,0,
+"brazilian, grill",1,1,3.9
+"brazilian, healthy food, juices, pizza",1,1,4.6
+"brazilian, italian",1,1,4.3
+"brazilian, mineira",1,0,
+"brazilian, north eastern",1,1,4.4
+"brazilian, seafood",1,1,4.2
+"brazilian, steak",1,1,4.6
+"breakfast, burger, sandwich",1,1,3.7
+"breakfast, cajun",1,1,4.1
+"breakfast, coffee and tea, modern australian",1,1,3.7
+"breakfast, diner",1,1,3.6
+"breakfast, diner, sandwich",1,1,4.3
+"breakfast, diner, southern",1,1,3.7
+"breakfast, french",1,1,3.8
+"breakfast, mexican",1,1,4.5
+"breakfast, mexican, southwestern",1,1,4.0
+"breakfast, modern australian",1,1,4.1
+"breakfast, pizza",1,1,3.5
+"breakfast, spanish, tapas",1,1,4.4
+"breakfast, vegetarian",1,1,4.2
+"british, burger, cafe",1,1,4.1
+"british, chinese, italian",1,1,3.8
+"british, french",1,1,4.4
+"british, scottish, seafood",1,1,4.1
+"british, scottish, steak",1,1,4.2
+"british, steak",1,1,4.0
+"burger, cafe, european, grill, south african, tapas",1,1,3.9
+"burger, cafe, pizza",1,1,4.0
+"burger, charcoal grill, italian",1,1,3.8
+"burger, chinese, continental, italian, north indian",1,1,3.4
+"burger, coffee and tea, modern australian",1,1,3.7
+"burger, contemporary, european",1,1,4.0
+"burger, continental, european, finger food, north indian, pizza",1,1,3.9
+"burger, continental, finger food, grill, seafood, south african",1,1,4.0
+"burger, continental, grill, street food",1,1,3.9
+"burger, desserts",1,1,3.9
+"burger, desserts, european, finger food, italian, north indian, pizza, street food",1,1,4.0
+"burger, desserts, sandwich",1,1,3.6
+"burger, desserts, vegetarian",1,1,4.2
+"burger, fast food, grill",1,1,3.6
+"burger, finger food, juices",1,1,3.6
+"burger, finger food, pizza",1,1,4.0
+"burger, german, sandwich",1,1,2.2
+"burger, gourmet fast food",1,1,4.3
+"burger, greek, sandwich",1,1,3.9
+"burger, grill, steak, sushi, tapas",1,1,4.3
+"burger, izgara",1,1,4.3
+"burger, pizza",1,1,3.9
+"burger, sandwich, seafood",1,1,4.4
+"burger, seafood",1,1,4.0
+"burmese, chinese, japanese, thai, tibetan, vietnamese",1,1,4.4
+"burmese, chinese, thai",1,1,3.4
+"b�_rek, desserts",1,1,4.7
+"cafe, charcoal grill, steak",1,1,4.5
+"cafe, chinese, continental, italian, mexican, north indian",1,1,3.7
+"cafe, chinese, continental, mexican, north indian",1,1,4.0
+"cafe, chinese, continental, north indian, thai",1,1,4.0
+"cafe, chinese, desserts, north indian",1,1,3.9
+"cafe, chinese, european, mexican, north indian, thai",1,1,4.5
+"cafe, chinese, fast food, north indian",1,1,3.9
+"cafe, chinese, fast food, seafood",1,1,3.8
+"cafe, chinese, italian, mexican",1,1,3.9
+"cafe, chinese, north indian, south indian",1,1,3.2
+"cafe, coffee and tea, indonesian, italian, western",1,1,4.6
+"cafe, coffee and tea, modern australian",1,1,3.8
+"cafe, coffee and tea, sandwich",1,1,3.4
+"cafe, coffee and tea, western",1,1,4.2
+"cafe, continental, desserts",1,1,4.4
+"cafe, continental, desserts, italian, juices, salad",1,1,4.2
+"cafe, continental, european, greek, italian, mediterranean, spanish",1,1,4.5
+"cafe, continental, italian, japanese",1,1,4.2
+"cafe, continental, italian, lebanese, mediterranean",1,1,4.1
+"cafe, continental, italian, mediterranean, mexican",1,1,3.6
+"cafe, continental, italian, pizza",1,1,4.1
+"cafe, continental, italian, street food",1,1,4.0
+"cafe, continental, lebanese, north indian",1,1,3.5
+"cafe, continental, mexican",1,0,
+"cafe, curry, indian",1,1,4.5
+"cafe, curry, indian, north indian",1,1,4.7
+"cafe, desserts, healthy food, juices",1,1,3.7
+"cafe, desserts, ice cream",1,1,3.1
+"cafe, desserts, ice cream, kiwi",1,1,4.0
+"cafe, desserts, italian, mediterranean, seafood",1,1,4.3
+"cafe, desserts, italian, mexican, salad",1,1,3.4
+"cafe, desserts, korean",1,1,4.5
+"cafe, desserts, mexican",1,1,4.7
+"cafe, desserts, tea",1,1,3.6
+"cafe, european, french, italian",1,1,3.7
+"cafe, european, mediterranean",1,1,4.2
+"cafe, european, mexican",1,1,4.4
+"cafe, fast food, healthy food",1,1,4.1
+"cafe, fast food, italian, japanese, north indian",1,1,3.6
+"cafe, fast food, italian, mexican, north indian",1,1,4.2
+"cafe, fast food, pizza",1,1,3.4
+"cafe, french",1,0,
+"cafe, french, italian",1,1,4.5
+"cafe, fusion, italian",1,1,3.8
+"cafe, greek, spanish, turkish",1,1,3.2
+"cafe, grill",1,1,4.0
+"cafe, healthy food, north indian",1,1,3.0
+"cafe, indian",1,1,3.8
+"cafe, italian, mexican",1,1,3.6
+"cafe, italian, salad",1,1,2.6
+"cafe, kiwi",1,1,4.3
+"cafe, korean",1,1,3.6
+"cafe, mediterranean",1,1,4.1
+"cafe, mughlai, north indian",1,1,3.2
+"cafe, north eastern",1,0,
+"cafe, patisserie",1,1,4.1
+"cafe, patisserie, world cuisine",1,1,4.2
+"cafe, pizza",1,1,3.5
+"cafe, sandwich, southern",1,1,4.3
+"cafe, scottish",1,1,4.7
+"cafe, street food",1,1,3.2
+"cafe, tibetan",1,0,
+"cafe, western",1,1,4.3
+cajun,1,1,4.7
+"cajun, caribbean, mexican",1,1,3.8
+"cajun, soul food, southern",1,1,3.6
+"canadian, chinese",1,1,3.0
+"cantonese, chinese, dim sum, seafood",1,1,3.9
+"cantonese, japanese, sushi",1,1,3.8
+caribbean,1,1,4.3
+"caribbean, seafood",1,1,4.3
+"caribbean, seafood, steak",1,1,3.5
+"charcoal grill, chinese, continental, fast food, mexican",1,1,4.0
+"charcoal grill, european, indonesian, italian, north indian, thai",1,1,4.4
+"chettinad, chinese, italian, lebanese, mexican, north indian",1,1,3.9
+"chettinad, chinese, north indian, seafood",1,1,3.5
+"chettinad, chinese, north indian, south indian",1,1,3.4
+"chettinad, north indian, south indian",1,1,3.9
+"chinese, continental, desserts, fast food, north indian, sandwich",1,1,3.8
+"chinese, continental, desserts, italian, mexican, north indian",1,1,2.6
+"chinese, continental, european, north indian, thai",1,1,4.3
+"chinese, continental, fast food",1,0,
+"chinese, continental, fast food, italian",1,1,3.4
+"chinese, continental, fast food, italian, north indian",1,1,3.2
+"chinese, continental, fast food, mexican, north indian",1,1,3.1
+"chinese, continental, fast food, mughlai, north indian",1,1,2.8
+"chinese, continental, fast food, north indian, thai",1,1,3.9
+"chinese, continental, goan, north indian, seafood",1,1,3.8
+"chinese, continental, indian",1,1,3.6
+"chinese, continental, indian, north indian",1,0,
+"chinese, continental, italian, japanese, north indian, thai",1,1,3.9
+"chinese, continental, italian, lebanese, mexican, north indian",1,1,3.5
+"chinese, continental, italian, mexican",1,1,4.1
+"chinese, continental, italian, north indian, south indian",1,1,4.1
+"chinese, continental, italian, north indian, thai",1,1,3.4
+"chinese, continental, japanese, north indian, thai",1,1,3.0
+"chinese, continental, kerala, north indian",1,1,4.2
+"chinese, continental, kerala, north indian, seafood, south indian",1,1,4.3
+"chinese, continental, malaysian, north indian, thai",1,1,3.8
+"chinese, continental, mediterranean",1,1,4.3
+"chinese, continental, mediterranean, north indian",1,1,4.1
+"chinese, continental, mediterranean, thai",1,1,3.4
+"chinese, continental, mexican",1,1,2.8
+"chinese, continental, mughlai",1,1,3.1
+"chinese, continental, north indian, pizza",1,1,3.7
+"chinese, continental, north indian, rajasthani",1,1,4.5
+"chinese, continental, north indian, south indian, street food",1,1,3.9
+"chinese, continental, north indian, street food",1,1,3.9
+"chinese, continental, singaporean",1,1,3.4
+"chinese, continental, south indian",1,0,
+"chinese, desserts, fast food",1,1,3.2
+"chinese, desserts, fast food, ice cream, north indian",1,1,2.5
+"chinese, desserts, fast food, north indian, south indian, street food",1,1,3.9
+"chinese, desserts, italian, north indian, street food",1,1,4.3
+"chinese, european",1,1,3.8
+"chinese, european, italian, mexican, north indian",1,1,3.4
+"chinese, european, italian, north indian, thai",1,1,3.2
+"chinese, fast food, ice cream",1,1,3.3
+"chinese, fast food, ice cream, north indian, south indian",1,1,2.7
+"chinese, fast food, italian, lebanese, mexican, north indian",1,1,2.5
+"chinese, fast food, italian, north indian, tibetan",1,1,3.2
+"chinese, fast food, lebanese",1,1,2.4
+"chinese, fast food, mithai, street food",1,1,2.9
+"chinese, fast food, north indian, raw meats",1,1,3.7
+"chinese, fast food, street food",1,1,2.9
+"chinese, fast food, tibetan",1,1,3.3
+"chinese, goan, indian, north indian",1,1,4.3
+"chinese, goan, north indian",1,1,3.8
+"chinese, goan, north indian, seafood",1,1,4.4
+"chinese, goan, seafood",1,1,4.2
+"chinese, healthy food",1,1,2.8
+"chinese, healthy food, north indian, south indian",1,1,3.1
+"chinese, hyderabadi, kashmiri, north indian",1,1,4.0
+"chinese, indian",1,0,
+"chinese, indian, malay, seafood, singaporean",1,1,3.0
+"chinese, indian, mithai, north indian, south indian, street food",1,1,2.9
+"chinese, indian, north indian, south indian",1,1,3.9
+"chinese, indonesian, japanese, thai, vietnamese",1,1,4.4
+"chinese, indonesian, malaysian, thai",1,1,3.3
+"chinese, italian, japanese, seafood",1,1,3.5
+"chinese, italian, lebanese, mexican, north indian, thai",1,1,4.4
+"chinese, italian, mediterranean, mexican, north indian, thai",1,1,4.2
+"chinese, italian, mediterranean, north indian",1,1,3.6
+"chinese, italian, mexican, pizza",1,1,4.0
+"chinese, italian, middle eastern, north indian, thai",1,1,3.5
+"chinese, italian, north indian, seafood, thai",1,1,3.0
+"chinese, japanese, malaysian, thai, vietnamese",1,1,3.3
+"chinese, japanese, north indian, thai",1,1,3.8
+"chinese, japanese, seafood, sushi, thai",1,1,3.7
+"chinese, japanese, sushi",1,1,4.5
+"chinese, japanese, tibetan",1,1,3.6
+"chinese, kashmiri",1,1,3.1
+"chinese, kashmiri, korean, north indian, thai",1,1,3.9
+"chinese, kashmiri, mughlai",1,1,3.3
+"chinese, kashmiri, north indian",1,0,
+"chinese, korean",1,1,3.0
+"chinese, lebanese",1,1,3.2
+"chinese, lucknowi",1,0,
+"chinese, malwani, north indian, seafood",1,1,3.5
+"chinese, mangalorean",1,1,3.7
+"chinese, mangalorean, mughlai, north indian",1,1,3.7
+"chinese, mangalorean, north indian",1,1,4.0
+"chinese, mediterranean, mughlai, north indian, thai",1,1,3.5
+"chinese, mithai, south indian",1,0,
+"chinese, mughlai, north indian, pizza",1,0,
+"chinese, mughlai, north indian, raw meats",1,1,2.9
+"chinese, mughlai, south indian",1,0,
+"chinese, naga, seafood, thai",1,1,3.8
+"chinese, north eastern",1,0,
+"chinese, north eastern, north indian",1,0,
+"chinese, north indian, south indian, thai",1,1,3.7
+"chinese, north indian, sri lankan",1,1,2.4
+"chinese, north indian, turkish",1,1,3.8
+"chinese, pizza, south indian",1,0,
+"chinese, seafood, vegetarian",1,1,3.6
+"chinese, steak",1,1,4.6
+"chinese, thai, tibetan",1,1,4.2
+"coffee and tea, cuban, latin american",1,1,3.9
+"coffee and tea, desserts",1,1,4.3
+"coffee and tea, mediterranean",1,1,4.3
+"coffee and tea, modern australian",1,1,2.4
+"coffee and tea, modern australian, tea",1,1,3.6
+"coffee and tea, patisserie",1,1,3.4
+contemporary,1,1,4.5
+"contemporary, european",1,1,4.9
+"contemporary, european, mediterranean",1,1,4.2
+"contemporary, grill, italian, steak, sushi",1,1,3.4
+"contemporary, italian",1,1,4.8
+"continental, desserts, fast food, indian",1,1,3.8
+"continental, desserts, ice cream",1,1,4.5
+"continental, desserts, italian, lebanese, mediterranean, north indian, south indian",1,1,3.3
+"continental, desserts, italian, north indian",1,1,4.1
+"continental, european, finger food, italian, north indian",1,1,4.1
+"continental, european, french, north indian",1,1,4.0
+"continental, european, german, seafood",1,1,4.7
+"continental, european, healthy food, salad",1,1,3.6
+"continental, european, italian, north indian",1,1,3.7
+"continental, european, pizza",1,1,4.2
+"continental, european, seafood",1,1,3.7
+"continental, fast food, italian, north indian",1,0,
+"continental, fast food, north eastern, south indian",1,1,3.5
+"continental, fast food, north indian, south indian",1,1,3.0
+"continental, fast food, north indian, south indian, street food",1,0,
+"continental, fast food, tea",1,1,3.9
+"continental, finger food",1,1,3.4
+"continental, finger food, italian, mediterranean, north indian",1,1,4.0
+"continental, finger food, italian, mexican, north indian",1,1,4.0
+"continental, finger food, italian, north indian, south indian, thai",1,1,4.5
+"continental, finger food, italian, thai",1,1,4.0
+"continental, french, goan, mangalorean",1,1,3.5
+"continental, german, italian",1,1,4.0
+"continental, goan, italian",1,1,3.7
+"continental, goan, italian, north indian, seafood",1,1,3.5
+"continental, healthy food, italian",1,1,4.0
+"continental, healthy food, italian, salad",1,1,3.9
+"continental, healthy food, north indian",1,1,4.0
+"continental, healthy food, north indian, salad",1,1,3.5
+"continental, italian, kashmiri, moroccan, north indian",1,1,3.6
+"continental, italian, lebanese, mexican, thai",1,1,3.1
+"continental, italian, lebanese, north indian",1,1,2.8
+"continental, italian, lebanese, north indian, thai",1,1,4.0
+"continental, italian, north indian, south indian",1,1,3.9
+"continental, italian, north indian, tex-mex",1,1,3.9
+"continental, kerala",1,1,4.5
+"continental, lebanese, mexican",1,0,
+"continental, lebanese, north indian",1,1,3.5
+"continental, mediterranean",1,1,4.2
+"continental, mediterranean, mexican",1,1,3.0
+"continental, mexican",1,1,4.6
+"continental, mexican, north indian",1,1,3.2
+"continental, north eastern, north indian",1,1,4.2
+"continental, north indian, pizza",1,1,3.4
+"continental, north indian, salad",1,1,3.6
+"continental, salad",1,1,4.1
+"continental, south indian",1,1,3.8
+"continental, tex-mex",1,1,3.8
+"cuban, spanish",1,1,4.4
+cuisine varies,1,0,
+"curry, indian, pakistani",1,1,4.7
+"deli, italian",1,1,4.9
+"desserts, european, italian",1,1,4.2
+"desserts, french, japanese",1,1,4.8
+"desserts, greek, sandwich",1,1,4.3
+"desserts, ice cream, north indian",1,1,3.5
+"desserts, ice cream, north indian, street food",1,1,3.8
+"desserts, ice cream, sandwich",1,1,4.6
+"desserts, italian, mediterranean, sushi",1,1,4.1
+"desserts, italian, north indian",1,1,4.0
+"desserts, italian, pizza",1,1,4.1
+"desserts, middle eastern, turkish",1,1,3.9
+"desserts, mithai",1,1,2.9
+"desserts, north indian",1,0,
+"desserts, pizza",1,1,3.1
+"desserts, restaurant cafe",1,1,4.2
+"desserts, restaurant cafe, turkish",1,1,4.2
+"desserts, sandwich, southern",1,1,3.9
+"desserts, south indian",1,1,4.1
+"desserts, south indian, street food",1,1,3.0
+"desserts, thai",1,1,3.7
+"d�_ner, kebab, turkish pizza",1,1,4.4
+"european, finger food",1,1,3.2
+"european, finger food, north indian",1,1,3.5
+"european, french, mediterranean",1,1,3.8
+"european, german",1,1,4.9
+"european, international, tapas",1,1,4.4
+"european, italian, mediterranean, thai",1,1,3.9
+"european, italian, sushi",1,1,3.0
+"european, kiwi",1,1,4.2
+"european, lebanese, mediterranean",1,1,4.2
+"european, lebanese, mexican, north indian",1,1,3.9
+"european, mediterranean",1,1,3.1
+"european, north indian, south indian",1,1,3.6
+"european, pizza",1,1,4.1
+"european, south african",1,1,4.6
+"european, south african, steak",1,1,4.5
+"european, spanish",1,1,4.3
+"fast food, french",1,1,3.0
+"fast food, fusion, western",1,1,3.2
+"fast food, gujarati, north indian, rajasthani",1,1,3.8
+"fast food, healthy food, salad",1,1,3.2
+"fast food, hyderabadi",1,1,3.9
+"fast food, italian, mexican",1,1,3.4
+"fast food, italian, south indian",1,0,
+"fast food, juices",1,0,
+"fast food, kerala",1,1,3.7
+"fast food, lebanese, north indian",1,0,
+"fast food, maharashtrian, north indian",1,1,2.7
+"fast food, mexican, tex-mex",1,1,3.6
+"fast food, mithai, north indian",1,0,
+"fast food, mithai, south indian",1,0,
+"fast food, mughlai, north indian, south indian",1,1,3.3
+"fast food, seafood",1,1,3.7
+"fast food, tibetan",1,1,2.6
+"finger food, greek, italian, spanish",1,1,4.1
+"finger food, italian",1,1,3.5
+"finger food, italian, middle eastern",1,1,3.7
+"finger food, italian, middle eastern, mughlai",1,1,3.3
+"finger food, pizza, salad",1,1,3.4
+"fish and chips, vietnamese",1,1,4.3
+"french, japanese",1,1,3.1
+"french, kiwi",1,1,4.4
+"french, seafood",1,1,4.6
+"french, western",1,1,4.3
+"german, ice cream",1,1,3.9
+"goan, north indian, seafood",1,1,4.5
+"goan, seafood",1,1,3.7
+greek,1,1,4.7
+"greek, italian",1,1,3.8
+"greek, lebanese",1,1,4.2
+"greek, mediterranean",1,1,3.6
+"greek, mediterranean, middle eastern",1,0,
+"greek, mediterranean, vegetarian",1,1,4.2
+"greek, mughlai, north indian",1,1,3.2
+"grill, indian",1,1,3.7
+"grill, mexican",1,1,4.3
+"grill, pizza",1,1,3.7
+"grill, seafood, steak",1,1,4.4
+"gujarati, kashmiri, maharashtrian, mughlai, north indian, south indian",1,1,4.4
+"gujarati, mughlai, rajasthani",1,1,3.6
+"gujarati, north indian, rajasthani",1,0,
+"gujarati, north indian, rajasthani, south indian",1,1,3.4
+"gujarati, north indian, south indian",1,1,3.7
+hawaiian,1,1,4.5
+"hawaiian, seafood",1,1,4.9
+"healthy food, italian, north indian, salad",1,1,3.4
+"healthy food, japanese, sushi",1,1,4.0
+"healthy food, juices, salad",1,1,3.7
+"healthy food, north indian",1,1,3.6
+"healthy food, north indian, rajasthani",1,1,3.1
+"hyderabadi, mughlai",1,1,4.1
+"hyderabadi, mughlai, north indian",1,1,3.3
+"ice cream, mithai, north indian, street food",1,1,4.3
+"ice cream, pizza",1,0,
+"ice cream, street food",1,1,2.9
+"indian, international",1,1,4.5
+"indian, international, vegetarian",1,1,3.8
+"indian, mediterranean, middle eastern",1,1,4.6
+"indian, mughlai, pakistani",1,1,4.2
+"indian, north indian, street food",1,1,4.4
+"indian, persian",1,0,
+"indian, rajasthani",1,1,4.1
+"indian, seafood",1,1,3.6
+indonesian,1,1,3.7
+"indonesian, malaysian",1,1,4.4
+"indonesian, peranakan",1,1,4.0
+"international, italian, southern",1,1,4.8
+"international, mediterranean, sandwich",1,1,4.5
+"international, pizza",1,1,3.8
+"international, southern",1,1,4.1
+"international, southern, vegetarian",1,1,4.2
+"international, tapas, vegetarian",1,1,4.5
+irish,1,1,4.3
+"italian, japanese, north indian",1,1,4.3
+"italian, latin american",1,1,4.0
+"italian, lebanese",1,1,4.3
+"italian, lebanese, mexican",1,1,3.6
+"italian, lebanese, north indian",1,1,3.5
+"italian, lebanese, pizza",1,1,3.3
+"italian, mediterranean, mexican",1,1,4.2
+"italian, mexican, world cuisine",1,1,4.4
+"italian, north indian, seafood, south indian",1,1,3.8
+"italian, north indian, south indian",1,1,3.7
+"italian, pizza, seafood",1,1,3.7
+"italian, pizza, vegetarian",1,1,3.7
+"italian, seafood, vegetarian",1,1,4.4
+"italian, spanish",1,1,4.3
+"italian, world cuisine",1,1,3.7
+"izgara, kebab",1,1,4.4
+"japanese, korean, tibetan, vietnamese",1,1,3.8
+"japanese, ramen",1,1,4.6
+"japanese, ramen, sushi",1,1,4.4
+"japanese, steak",1,1,3.9
+"japanese, sushi, teriyaki",1,1,4.1
+"japanese, thai",1,1,3.6
+"kashmiri, mughlai",1,1,4.2
+"kerala, malaysian, sri lankan, thai, vietnamese",1,1,4.0
+"kerala, seafood, south indian",1,1,4.0
+"korean, mughlai, nepalese, north indian, tibetan",1,0,
+"latin american, mexican",1,1,3.2
+"latin american, peruvian",1,1,3.6
+"latin american, steak",1,1,4.1
+"lebanese, mughlai, north indian",1,1,3.8
+"lebanese, north indian",1,1,3.4
+"lucknowi, mughlai, north indian",1,0,
+"lucknowi, north indian",1,0,
+"malaysian, north indian, sri lankan",1,1,3.5
+"malaysian, thai",1,1,3.6
+"mediterranean, middle eastern, turkish",1,1,4.3
+"mediterranean, north indian, spanish",1,1,3.9
+"mediterranean, tapas, vegetarian",1,1,4.0
+"mediterranean, turkish",1,1,4.2
+"mexican, mughlai, north indian, thai",1,1,4.1
+"mexican, north indian",1,1,3.7
+"mexican, southwestern, sushi",1,1,4.2
+"mexican, southwestern, tex-mex",1,1,4.2
+"mexican, spanish",1,1,4.1
+"mexican, tex-mex",1,1,3.9
+"mexican, vegetarian",1,1,4.5
+"middle eastern, north indian, pizza",1,1,4.2
+"mithai, south indian",1,1,3.3
+"modern australian, tea",1,1,3.5
+"mughlai, north indian, pakistani",1,1,3.8
+"mughlai, north indian, rajasthani, south indian, street food",1,1,3.6
+"mughlai, north indian, street food",1,1,3.5
+"naga, tibetan",1,1,3.4
+"nepalese, south indian",1,0,
+new american,1,1,3.6
+"new american, tapas",1,1,4.6
+"north eastern, north indian",1,1,3.0
+"north indian, parsi",1,1,4.2
+"north indian, pizza",1,1,3.5
+"north indian, south indian, tibetan",1,0,
+"north indian, tibetan",1,1,3.7
+"pizza, sandwich, vegetarian",1,1,3.8
+"pizza, seafood, steak",1,1,4.0
+pub food,1,1,4.4
+"raw meats, street food",1,0,
+sandwich,1,1,4.1
+"sandwich, seafood, steak",1,1,4.5
+"sandwich, sushi, tapas",1,1,3.6
+"seafood, southern",1,1,3.9
+"seafood, steak",1,1,4.0
+"seafood, steak, vegetarian",1,1,4.2
+sri lankan,1,1,4.0
+"street food, tibetan",1,0,
+"sushi, teriyaki",1,1,4.5
+"sushi, thai",1,1,4.0
+turkish pizza,1,1,4.3
+world cuisine,1,1,4.9

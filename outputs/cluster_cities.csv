@@ -1,0 +1,241 @@
+cluster,City,restaurants
+-1,Abu Dhabi,10
+-1,Agra,7
+-1,Ahmedabad,16
+-1,Albany,5
+-1,Allahabad,2
+-1,Amritsar,11
+-1,Ankara,14
+-1,Armidale,1
+-1,Athens,7
+-1,Auckland,10
+-1,Augusta,13
+-1,Aurangabad,2
+-1,Balingup,1
+-1,Bandung,1
+-1,Bangalore,9
+-1,Beechworth,1
+-1,Bhopal,9
+-1,Bhubaneshwar,12
+-1,Birmingham,9
+-1,Bogor,2
+-1,Boise,9
+-1,Bras�_lia,20
+-1,Cape Town,6
+-1,Cedar Rapids/Iowa City,13
+-1,Chandigarh,7
+-1,Chatham-Kent,1
+-1,Chennai,20
+-1,Clatskanie,1
+-1,Cochrane,1
+-1,Coimbatore,8
+-1,Colombo,10
+-1,Columbus,14
+-1,Consort,1
+-1,Dalton,14
+-1,Davenport,20
+-1,Dehradun,8
+-1,Des Moines,12
+-1,Dicky Beach,1
+-1,Doha,12
+-1,Dubai,20
+-1,Dubuque,8
+-1,East Ballina,1
+-1,Edinburgh,4
+-1,Faridabad,5
+-1,Fernley,1
+-1,Flaxton,1
+-1,Forrest,1
+-1,Gainesville,15
+-1,Goa,17
+-1,Gurgaon,6
+-1,Guwahati,10
+-1,Hepburn Springs,2
+-1,Huskisson,1
+-1,Hyderabad,12
+-1,Indore,11
+-1,Inner City,2
+-1,Inverloch,1
+-1,Jaipur,12
+-1,Jakarta,15
+-1,Johannesburg,1
+-1,Kanpur,3
+-1,Kochi,20
+-1,Kolkata,10
+-1,Lakes Entrance,1
+-1,Lakeview,1
+-1,Lincoln,1
+-1,London,3
+-1,Lorn,1
+-1,Lucknow,11
+-1,Ludhiana,7
+-1,Macedon,1
+-1,Macon,20
+-1,Makati City,2
+-1,Manchester,5
+-1,Mandaluyong City,4
+-1,Mangalore,1
+-1,Mayfield,1
+-1,Mc Millan,1
+-1,Middleton Beach,1
+-1,Miller,1
+-1,Mohali,1
+-1,Monroe,1
+-1,Montville,1
+-1,Mumbai,20
+-1,Mysore,11
+-1,Nagpur,9
+-1,Nashik,14
+-1,New Delhi,54
+-1,Noida,1
+-1,Ojo Caliente,1
+-1,Orlando,15
+-1,Palm Cove,1
+-1,Panchkula,1
+-1,Pasay City,3
+-1,Pasig City,3
+-1,Patna,6
+-1,Paynesville,1
+-1,Penola,1
+-1,Pensacola,14
+-1,Phillip Island,1
+-1,Pocatello,12
+-1,Potrero,1
+-1,Pretoria,14
+-1,Princeton,1
+-1,Puducherry,2
+-1,Pune,14
+-1,Quezon City,1
+-1,Ranchi,7
+-1,Randburg,1
+-1,Rest of Hawaii,13
+-1,Rio de Janeiro,20
+-1,San Juan City,2
+-1,Sandton,11
+-1,Santa Rosa,2
+-1,Savannah,3
+-1,Secunderabad,2
+-1,Sharjah,15
+-1,Singapore,3
+-1,Sioux City,12
+-1,Surat,5
+-1,S��o Paulo,20
+-1,Tagaytay City,1
+-1,Taguig City,4
+-1,Tampa Bay,20
+-1,Tangerang,2
+-1,Tanunda,1
+-1,Trentham East,1
+-1,Valdosta,15
+-1,Varanasi,13
+-1,Vernonia,1
+-1,Victor Harbor,1
+-1,Vineland Station,1
+-1,Vizag,10
+-1,Waterloo,20
+-1,Weirton,1
+-1,Wellington City,1
+-1,Winchester Bay,1
+-1,Yorkton,1
+-1,��stanbul,9
+0,Albany,15
+1,Athens,13
+10,Orlando,5
+11,Pensacola,6
+12,Pocatello,8
+13,Rest of Hawaii,7
+14,Savannah,17
+15,Singapore,12
+16,Singapore,5
+17,Sioux City,8
+18,Valdosta,5
+19,Abu Dhabi,10
+2,Augusta,7
+20,Sharjah,5
+21,Agra,7
+22,Ahmedabad,5
+23,Allahabad,13
+24,Amritsar,6
+25,Aurangabad,7
+26,Aurangabad,7
+27,Bangalore,5
+28,Bangalore,6
+29,Bhopal,5
+3,Boise,11
+30,Bhubaneshwar,5
+31,Chandigarh,6
+32,Chandigarh,5
+33,Coimbatore,5
+34,Coimbatore,7
+35,Dehradun,5
+36,Faridabad,72
+36,New Delhi,5
+37,Faridabad,17
+38,Faridabad,65
+39,Faridabad,13
+4,Cedar Rapids/Iowa City,7
+40,Faridabad,39
+41,Faridabad,18
+42,Ghaziabad,25
+42,New Delhi,769
+42,Noida,836
+43,Gurgaon,52
+44,Gurgaon,1006
+44,New Delhi,2
+45,Gurgaon,6
+46,Guwahati,5
+47,Hyderabad,6
+48,Indore,9
+49,Jaipur,8
+5,Columbus,6
+50,Kanpur,9
+51,Kanpur,6
+52,Kolkata,5
+53,Kolkata,5
+54,Lucknow,6
+55,Ludhiana,11
+56,Mangalore,10
+57,Mysore,8
+58,Nagpur,5
+59,Nagpur,5
+6,Dalton,6
+60,New Delhi,3311
+60,Noida,1
+61,New Delhi,105
+62,New Delhi,818
+63,New Delhi,18
+64,New Delhi,12
+65,New Delhi,18
+66,New Delhi,40
+67,New Delhi,7
+68,New Delhi,28
+69,New Delhi,5
+7,Des Moines,8
+70,New Delhi,48
+71,Noida,59
+72,Noida,60
+73,Noida,20
+74,Noida,10
+75,Patna,11
+76,Puducherry,18
+77,Pune,6
+78,Ranchi,9
+79,Surat,7
+8,Dubuque,12
+80,Surat,8
+81,Vadodara,10
+82,Vizag,5
+83,Auckland,10
+84,Wellington City,19
+85,Birmingham,11
+86,Edinburgh,16
+87,London,17
+88,Manchester,15
+89,Doha,8
+9,Gainesville,5
+90,Cape Town,14
+91,Johannesburg,5
+92,Pretoria,6
+93,Colombo,9
+94,Ankara,6
+95,��stanbul,5

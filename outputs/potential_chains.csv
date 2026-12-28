@@ -1,0 +1,745 @@
+chain_name,outlets,mean_rating,rated,total_votes,mean_votes
+cafe coffee day,83,2.9970149253731346,67,2428,29.253012048192772
+domino's pizza,79,2.925675675675676,74,6643,84.0886075949367
+subway,63,3.00327868852459,61,6124,97.2063492063492
+green chick chop,51,3.097727272727273,44,964,18.901960784313726
+mcdonald's,48,3.4106382978723406,47,5291,110.22916666666667
+keventers,34,3.36551724137931,29,1263,37.14705882352941
+pizza hut,30,3.4344827586206894,29,4961,165.36666666666667
+giani,29,3.25,24,854,29.448275862068964
+baskin robbins,28,3.25625,16,428,15.285714285714286
+barbeque nation,26,4.353846153846154,26,28142,1082.3846153846155
+barista,22,3.2190476190476187,21,815,37.04545454545455
+dunkin' donuts,22,3.6315789473684212,19,5974,271.54545454545456
+giani's,22,3.4000000000000004,18,1150,52.27272727272727
+costa coffee,20,3.4499999999999997,14,861,43.05
+pind balluchi,20,2.9222222222222225,18,5582,279.1
+pizza hut delivery,19,2.8055555555555554,18,1527,80.36842105263158
+sagar ratna,19,2.9631578947368418,19,4038,212.52631578947367
+twenty four seven,19,3.1384615384615384,13,280,14.736842105263158
+wah ji wah,19,2.6176470588235294,17,1026,54.0
+chaayos,18,3.7470588235294113,17,2473,137.38888888888889
+kfc,18,2.9058823529411764,17,2331,129.5
+republic of chicken,18,2.9066666666666667,15,234,13.0
+starbucks,18,3.8055555555555554,18,7139,396.6111111111111
+burger king,16,3.40625,16,4617,288.5625
+haldiram's,16,3.625,16,4525,282.8125
+shree rathnam,15,3.2142857142857144,14,1083,72.2
+aggarwal sweets,14,2.775,4,39,2.7857142857142856
+bikanervala,14,3.4384615384615387,13,2980,212.85714285714286
+frontier,14,3.0461538461538464,13,125,8.928571428571429
+moti mahal delux,14,3.0,14,1023,73.07142857142857
+behrouz biryani,13,3.4499999999999997,12,509,39.15384615384615
+bikaner sweets,13,2.9,6,88,6.769230769230769
+karim's,13,3.283333333333333,12,6878,529.0769230769231
+"34, chowringhee lane",12,3.0454545454545454,11,777,64.75
+apni rasoi,12,2.9125,8,489,40.75
+chicago pizza,12,2.79,10,633,52.75
+burger point,11,3.46,10,574,52.18181818181818
+madras cafe,11,3.0142857142857147,7,389,35.36363636363637
+wow! momo,11,3.0300000000000002,10,1119,101.72727272727273
+gopala,10,3.29,10,264,26.4
+berco's,9,3.5625,8,5394,599.3333333333334
+cocoberry,9,3.4222222222222225,9,564,62.666666666666664
+nirula's ice cream,9,3.085714285714286,7,117,13.0
+sardar a pure meat shop,9,3.1,5,112,12.444444444444445
+shama chicken corner,9,3.233333333333333,3,69,7.666666666666667
+yo! china,9,2.988888888888889,9,1951,216.77777777777777
+angels in my kitchen,8,3.4125,8,1241,155.125
+chowringhee,8,3.4166666666666665,6,785,98.125
+faasos,8,2.9375,8,77,9.625
+kebab xpress,8,3.025,8,708,88.5
+ovenstory pizza,8,3.3333333333333335,6,100,12.5
+punjabi chaap corner,8,3.1333333333333333,6,221,27.625
+punjabi tadka,8,2.914285714285714,7,182,22.75
+slice of italy,8,2.6625,8,1496,187.0
+btw,7,3.2857142857142856,7,998,142.57142857142858
+chawla's�_,7,2.65,6,364,52.0
+china town,7,2.84,5,68,9.714285714285714
+chinese hut,7,3.1833333333333336,6,261,37.285714285714285
+dolce gelato,7,3.1,2,18,2.5714285714285716
+khan chacha,7,3.46,5,4610,658.5714285714286
+mocha,7,4.185714285714286,7,3111,444.42857142857144
+nazeer foods,7,3.3285714285714287,7,1628,232.57142857142858
+rollsking,7,3.6999999999999997,7,1814,259.14285714285717
+the yellow chilli,7,3.6714285714285713,7,1526,218.0
+tibb's frankie,7,3.3166666666666664,6,260,37.142857142857146
+tpot,7,3.4000000000000004,2,43,6.142857142857143
+al bake,6,2.9499999999999997,6,396,66.0
+bikaner sweets & restaurant,6,3.1,1,11,1.8333333333333333
+biryani blues,6,3.6666666666666665,6,776,129.33333333333334
+cafe coffee day - the lounge,6,2.8000000000000003,6,330,55.0
+farzi cafe,6,4.366666666666666,6,10098,1683.0
+goli vada pav no. 1,6,3.3,5,548,91.33333333333333
+kings kulfi,6,3.4,4,82,13.666666666666666
+mainland china,6,3.716666666666667,6,2541,423.5
+moti mahal delux tandoori trail,6,2.733333333333333,6,501,83.5
+mr. sub,6,3.1,5,217,36.166666666666664
+pudding & pie,6,3.1666666666666665,6,258,43.0
+punjabi rasoi,6,2.5,3,207,34.5
+sanjha chulha,6,2.9,5,398,66.33333333333333
+southy,6,2.716666666666667,6,643,107.16666666666667
+tgi friday's,6,3.85,6,4357,726.1666666666666
+the beer cafe,6,3.62,5,1987,331.1666666666667
+the diet kitchen,6,3.75,6,314,52.333333333333336
+wrapss,6,3.08,5,510,85.0
+aggarwal sweet corner,5,3.15,2,41,8.2
+aggarwal sweet india,5,2.8333333333333335,3,35,7.0
+cake point,5,2.9,3,49,9.8
+captain grub,5,3.54,5,1408,281.6
+chili's,5,4.58,5,8156,1631.2
+chinese corner,5,3.1,2,398,79.6
+da pizza corner,5,2.825,4,23,4.6
+flirty momo's,5,2.92,5,89,17.8
+happy hakka,5,3.8600000000000003,5,1471,294.2
+instapizza,5,3.8,5,1406,281.2
+kake da hotel,5,3.28,5,2327,465.4
+kettle & kegs,5,,0,5,1.0
+kwality wall's swirl's,5,3.0,1,6,1.2
+l'opera,5,3.8200000000000003,5,1046,209.2
+mad over donuts,5,3.7399999999999998,5,676,135.2
+nando's,5,3.925,4,4045,809.0
+nathu's sweets,5,2.7199999999999998,5,1003,200.6
+nukkadwala,5,3.525,4,206,41.2
+pirates of grill,5,4.0,5,7132,1426.4
+pita pit,5,3.7,5,1703,340.6
+punjab grill,5,4.34,5,5424,1084.8
+red chilli,5,3.125,4,247,49.4
+sandoz,5,3.0,4,225,45.0
+sgf - spice grill flame,5,3.2,5,187,37.4
+shree bikaner misthan bhandar,5,3.0,5,69,13.8
+swagath,5,3.62,5,1819,363.8
+texas roadhouse,5,3.8600000000000003,5,783,156.6
+the chinese hut,5,2.8600000000000003,5,155,31.0
+the midnight heroes,5,3.66,5,1111,222.2
+viva hyderabad,5,2.38,5,243,48.6
+aapki rasoi,4,3.05,2,34,8.5
+ab's - absolute barbecues,4,4.825,4,13400,3350.0
+applebee's,4,3.9,4,1057,264.25
+bawarchi,4,3.125,4,86,21.5
+big chill,4,4.475,4,10853,2713.25
+bun intended,4,3.95,4,615,153.75
+burger xpress,4,3.25,2,116,29.0
+chai garam,4,2.9,1,9,2.25
+chai point,4,3.1,4,623,155.75
+chaska,4,3.1666666666666665,3,220,55.0
+chawla's 2,4,2.266666666666667,3,116,29.0
+colonel's kababz,4,3.2,4,766,191.5
+dck- dana choga's kitchen,4,3.125,4,1037,259.25
+deez biryani & kebabs,4,3.6500000000000004,4,1532,383.0
+freshmenu,4,3.725,4,467,116.75
+gelato vinto,4,2.975,4,70,17.5
+gogourmet,4,3.5333333333333337,3,99,24.75
+gola sizzlers,4,3.3,4,1968,492.0
+hong kong express,4,3.475,4,510,127.5
+hot pot,4,2.766666666666667,3,232,58.0
+jamie's italian,4,4.05,4,663,165.75
+jungle jamboree,4,3.8249999999999997,4,2705,676.25
+kathi junction,4,3.25,2,174,43.5
+meatwale.com,4,,0,4,1.0
+momo-cha,4,2.725,4,124,31.0
+mx corn,4,3.1,1,10,2.5
+nirula's,4,2.65,4,478,119.5
+nite bites,4,3.175,4,507,126.75
+nizam's kathi kabab,4,3.65,4,2356,589.0
+open oven,4,3.475,4,553,138.25
+pakwan,4,2.766666666666667,3,126,31.5
+public cafe,4,2.4,4,107,26.75
+punjabi zaika,4,3.1333333333333333,3,223,55.75
+punjabi's veg grill,4,3.0666666666666664,3,25,6.25
+puri bakers,4,3.725,4,432,108.0
+qureshi's kabab corner,4,3.575,4,744,186.0
+rainbows,4,3.1,4,113,28.25
+south indian hut,4,3.15,2,43,10.75
+sugar & spice - le marche,4,2.9,4,351,87.75
+super cake shop,4,2.733333333333333,3,20,5.0
+tea villa cafe,4,3.925,4,5167,1291.75
+the coffee bean & tea leaf,4,3.425,4,855,213.75
+the kathis,4,3.0,4,247,61.75
+zaika,4,2.85,4,245,61.25
+221 b baker street,3,3.3666666666666667,3,215,71.66666666666667
+aggarwal bikaner sweets,3,3.0,1,10,3.3333333333333335
+aggarwal sweet centre,3,,0,6,2.0
+aggarwal sweets india,3,2.5999999999999996,2,61,20.333333333333332
+amici cafe,3,3.6999999999999997,3,1896,632.0
+amul ice-cream parlour,3,3.0,1,5,1.6666666666666667
+bake n shake,3,4.2,3,446,148.66666666666666
+baked buns,3,3.4,3,273,91.0
+barshala,3,3.266666666666667,3,85,28.333333333333332
+bats on delivery,3,2.6999999999999997,3,108,36.0
+bharat sweets,3,3.3333333333333335,3,65,21.666666666666668
+big yellow door,3,4.266666666666667,3,7511,2503.6666666666665
+bikkgane biryani,3,3.9666666666666663,3,1882,627.3333333333334
+biryani by kilo,3,4.0,3,553,184.33333333333334
+breaktym,3,2.766666666666667,3,37,12.333333333333334
+bunty dhaba,3,2.8333333333333335,3,84,28.0
+burger singh,3,3.4333333333333336,3,757,252.33333333333334
+cafe delhi heights,3,4.033333333333333,3,2711,903.6666666666666
+cafe turtle,3,3.4333333333333336,3,861,287.0
+cakes & bakes,3,3.1666666666666665,3,92,30.666666666666668
+captain bill$ deliverz,3,2.533333333333333,3,273,91.0
+changezi chicken,3,3.5,3,1017,339.0
+chaophraya,3,4.166666666666667,3,505,168.33333333333334
+chawla's chic inn,3,3.033333333333333,3,155,51.666666666666664
+chawla's tandoori junction,3,3.4,2,195,65.0
+chimney,3,3.033333333333333,3,95,31.666666666666668
+chinese food,3,3.0,2,21,7.0
+chinese food corner,3,2.5,1,20,6.666666666666667
+defence bakery,3,3.6999999999999997,3,791,263.6666666666667
+desi vibes,3,3.9,3,3043,1014.3333333333334
+dilli darbar,3,3.1,3,204,68.0
+doughlicious,3,3.5,3,304,101.33333333333333
+d�_ner grill,3,3.8000000000000003,3,590,196.66666666666666
+finger licious,3,3.3,2,325,108.33333333333333
+flavors of london,3,3.0,1,10,3.3333333333333335
+flying cakes,3,2.2333333333333334,3,205,68.33333333333333
+food plaza,3,3.2,1,24,8.0
+food scouts,3,4.433333333333334,3,312,104.0
+foodhall,3,3.8,2,143,47.666666666666664
+foodies,3,,0,0,0.0
+gazebo,3,4.166666666666667,3,1279,426.3333333333333
+goosebumps,3,3.8000000000000003,3,387,129.0
+habibi express,3,2.25,2,177,59.0
+hangchuaa's chinese food corner,3,2.966666666666667,3,60,20.0
+hard rock cafe,3,4.2,3,3491,1163.6666666666667
+hasty tasty,3,3.05,2,99,33.0
+havmor ice cream,3,3.3666666666666667,3,57,19.0
+health buzzz,3,3.1333333333333333,3,40,13.333333333333334
+hira sweets,3,3.033333333333333,3,140,46.666666666666664
+huhot mongolian grill,3,3.766666666666667,3,618,206.0
+indian coffee house,3,3.533333333333333,3,1811,603.6666666666666
+jaiveer naan & chaap,3,2.9,3,133,44.333333333333336
+joost juice bar,3,3.2,1,10,3.3333333333333335
+just vada pav,3,3.6,1,97,32.333333333333336
+kanwarji's,3,3.4333333333333336,3,232,77.33333333333333
+kb's kulfi & icecream,3,3.133333333333333,3,73,24.333333333333332
+kerala cafe,3,3.0666666666666664,3,214,71.33333333333333
+krispy kreme,3,3.9333333333333336,3,1257,419.0
+la pino'z pizza,3,3.966666666666667,3,394,131.33333333333334
+little chef,3,3.4,3,318,106.0
+mamagoto,3,4.166666666666667,3,2633,877.6666666666666
+midnight hunger hub,3,4.033333333333333,3,114,38.0
+mitra da dhaba,3,3.15,2,273,91.0
+movenpick,3,3.966666666666667,3,253,84.33333333333333
+mr. brown,3,3.8666666666666667,3,285,95.0
+muradabadi shahi biryani & chicken corner,3,2.95,2,92,30.666666666666668
+naivedyam,3,3.8666666666666667,3,2481,827.0
+new madras cafe,3,2.95,2,47,15.666666666666666
+niti shake & ice cream hub,3,3.8,1,25,8.333333333333334
+not just paranthas,3,3.3333333333333335,3,1647,549.0
+om sweets & snacks,3,3.1333333333333333,3,638,212.66666666666666
+onesta,3,4.5,3,2821,940.3333333333334
+palmshore,3,4.3,3,2228,742.6666666666666
+pizza hub,3,,0,7,2.3333333333333335
+pizza station,3,3.25,2,28,9.333333333333334
+polka pastry & snack bar,3,3.1,3,139,46.333333333333336
+punjab restaurant,3,3.266666666666667,3,137,45.666666666666664
+punjabi by nature,3,3.6666666666666665,3,2328,776.0
+punjabi dhaba,3,3.3,2,107,35.666666666666664
+punjabi pakwaan,3,3.1333333333333333,3,199,66.33333333333333
+qd's restaurant,3,4.033333333333333,3,3536,1178.6666666666667
+radha swami shudh vaishno dhaba,3,,0,6,2.0
+riyaz biryani corner,3,,0,3,1.0
+roll club,3,3.0666666666666664,3,162,54.0
+rollmaal,3,3.4,3,719,239.66666666666666
+saravana bhavan,3,4.133333333333334,3,7238,2412.6666666666665
+shahenshah,3,3.1333333333333333,3,72,24.0
+shawarma wala,3,3.1,2,255,85.0
+side wok,3,3.8666666666666667,3,875,291.6666666666667
+sodabottleopenerwala,3,4.066666666666666,3,5374,1791.3333333333333
+speedy chow,3,3.466666666666667,3,623,207.66666666666666
+sri balaji,3,3.5,2,155,51.666666666666664
+street foods by punjab grill,3,2.9000000000000004,2,79,26.333333333333332
+sushiya express,3,3.6333333333333333,3,144,48.0
+taco bell,3,3.8666666666666667,3,825,275.0
+talaga sampireun,3,4.9,3,5514,1838.0
+tea halt,3,2.8666666666666667,3,118,39.333333333333336
+the chai story,3,3.6999999999999997,3,206,68.66666666666667
+the chaiwalas,3,2.9,1,9,3.0
+the fisherman's wharf,3,4.266666666666667,3,1022,340.6666666666667
+the golden dragon,3,2.8333333333333335,3,304,101.33333333333333
+tikka junction,3,3.4333333333333336,3,150,50.0
+tikka town,3,3.033333333333333,3,309,103.0
+true blue,3,3.1666666666666665,3,68,22.666666666666668
+urban punjab,3,3.4333333333333336,3,403,134.33333333333334
+veg ex,3,3.6,3,113,37.666666666666664
+wah g wah,3,2.6500000000000004,2,46,15.333333333333334
+wok on fire,3,3.8000000000000003,3,542,180.66666666666666
+zaffran,3,4.166666666666667,3,1661,553.6666666666666
+zizo,3,3.8666666666666667,3,1371,457.0
+10 downing street,2,4.0,2,670,335.0
+34 parkstreet lane,2,3.05,2,31,15.5
+4700bc popcorn,2,3.5,2,176,88.0
+6 pack momos,2,2.8,1,8,4.0
+a piece of paris,2,3.75,2,81,40.5
+aap ki khatir,2,,0,0,0.0
+ab's absolute barbecues,2,4.85,2,3151,1575.5
+adarsh kulfi,2,3.0,1,10,5.0
+adyar ananda bhavan,2,3.15,2,407,203.5
+aggarwal bikaneri sweets,2,2.9,1,11,5.5
+aggarwal sweet & bakers,2,2.9,1,5,2.5
+aggarwal sweets & restaurant,2,2.7,1,11,5.5
+aggarwal sweets centre,2,2.9,1,5,2.5
+aggarwal's sweets paradise,2,2.8,2,24,12.0
+al zaika,2,2.9,1,9,4.5
+alaturka,2,2.95,2,302,151.0
+all about food,2,3.9,1,305,152.5
+amar bakery,2,3.3,1,13,6.5
+americana kitchen and bar,2,2.5999999999999996,2,326,163.0
+ammu's south indian restaurant,2,2.95,2,55,27.5
+amritsari dhaba,2,3.05,2,28,14.0
+anand sweets,2,,0,3,1.5
+angeethi,2,3.05,2,118,59.0
+anjlika pastry shop,2,3.75,2,349,174.5
+ankur family restaurant,2,2.8499999999999996,2,11,5.5
+anupam sweets,2,2.55,2,29,14.5
+arabian delites,2,3.6,2,214,107.0
+arabian nites,2,3.65,2,397,198.5
+ashok meat wala,2,3.55,2,146,73.0
+ashoka restaurant,2,3.55,2,318,159.0
+asian haus,2,4.0,2,1046,523.0
+au bon pain,2,3.25,2,511,255.5
+aureo dine & bake house,2,3.5,1,370,185.0
+baba chicken ludhiana wale,2,3.1,1,7,3.5
+bake club,2,3.1500000000000004,2,59,29.5
+bake walkers,2,,0,0,0.0
+baker street,2,3.8499999999999996,2,831,415.5
+baker's stop,2,3.75,2,241,120.5
+bakers oven,2,3.6,2,252,126.0
+baking bad,2,3.75,2,795,397.5
+bakingo,2,2.85,2,15,7.5
+balaji dhaba,2,2.7,1,14,7.0
+barbeque ville,2,4.1,2,372,186.0
+basil tree,2,2.9,2,527,263.5
+beijing street,2,3.7,2,242,121.0
+beliram degchiwala,2,3.5,2,333,166.5
+bengal sweet corner,2,2.8,2,192,96.0
+bhappe di hatti,2,3.3,2,45,22.5
+bhimsain's bengali sweet house,2,3.15,2,564,282.0
+bhoj restaurant,2,3.25,2,143,71.5
+big biryani,2,,0,1,0.5
+big dragon,2,3.35,2,189,94.5
+big fat sandwich,2,3.2,2,253,126.5
+big wong xl,2,3.95,2,361,180.5
+bijoli grill,2,3.7,2,525,262.5
+bikaner kesarvala,2,3.2,1,26,13.0
+bikaner misthan bhandar,2,,0,0,0.0
+bikaner rasoi,2,,0,1,0.5
+bikaner sweets & bakers,2,,0,2,1.0
+bikaner's,2,2.65,2,15,7.5
+bikano chat cafe,2,2.8,2,93,46.5
+biryani art,2,3.6999999999999997,2,352,176.0
+biryani bot,2,,0,3,1.5
+biryani express,2,,0,1,0.5
+biryani vice,2,3.6,1,19,9.5
+biryaniwala,2,2.35,2,94,47.0
+black pepper,2,4.1,1,223,111.5
+blue tokai coffee roasters,2,3.85,2,279,139.5
+bobby tikki wala,2,2.9,2,143,71.5
+bombay brasserie,2,4.4,2,1984,992.0
+bon bon pastry shop,2,3.3,2,304,152.0
+bonjuz,2,3.1,1,8,4.0
+brijwasi restaurant,2,3.0,2,71,35.5
+brown town,2,2.7,1,13,6.5
+burger hut,2,3.2,2,335,167.5
+burger joint,2,3.5,1,165,82.5
+burgrill,2,4.45,2,427,213.5
+bu��no,2,3.75,2,117,58.5
+cafe brown sugar,2,3.6500000000000004,2,551,275.5
+cafe buddy's,2,2.9,1,6,3.0
+cafe coffee day the square,2,3.6500000000000004,2,410,205.0
+cafe diva,2,3.8499999999999996,2,456,228.0
+caffe 9,2,4.2,2,1030,515.0
+caffe tonino,2,3.8499999999999996,2,1604,802.0
+caff�� la poya,2,3.7,1,164,82.0
+cake 24x7,2,3.3,1,27,13.5
+cake palace,2,3.25,2,171,85.5
+carl's jr.,2,3.65,2,503,251.5
+ceviche tapas bar & restaurant,2,4.25,2,1993,996.5
+chaap point,2,3.2,2,34,17.0
+chai mantra,2,3.2,1,18,9.0
+chai thela,2,3.1,1,11,5.5
+chalte firte momos & special foods,2,3.35,2,267,133.5
+chao cart,2,3.2,2,36,18.0
+chauhan hotel,2,2.9,1,11,5.5
+chawla family restaurant,2,3.05,2,101,50.5
+chawla's,2,3.3499999999999996,2,185,92.5
+chawla's tandoori xpress,2,2.85,2,120,60.0
+chawlas 2,2,3.0,1,28,14.0
+chawnsan chef,2,3.4,2,117,58.5
+chennai express,2,3.2,1,15,7.5
+chick-fil-a,2,3.7,2,192,96.0
+chili's grill & bar,2,3.9499999999999997,2,813,406.5
+chilli tadka,2,,0,3,1.5
+china garden,2,3.8499999999999996,2,1159,579.5
+china hot pot,2,2.75,2,31,15.5
+china hut,2,2.7,2,34,17.0
+chinese fast food,2,,0,0,0.0
+chinese hot,2,,0,1,0.5
+chinese king,2,2.5,2,77,38.5
+choco kraft,2,3.2,1,14,7.0
+chokola,2,3.45,2,397,198.5
+chutneez restaurant lounge & bar,2,2.55,2,256,128.0
+cinnabon,2,4.0,2,757,378.5
+circus,2,3.95,2,719,359.5
+clever fox cafe,2,3.1,2,51,25.5
+coco bambu,2,4.550000000000001,2,47,23.5
+coldpress company,2,4.05,2,108,54.0
+comesum,2,2.35,2,300,150.0
+cones & curries,2,3.7,1,153,76.5
+cook du kdu,2,3.1500000000000004,2,164,82.0
+country curries,2,3.1,2,147,73.5
+crazy noodles,2,3.6,1,509,254.5
+crudo juicery,2,4.3,2,187,93.5
+crust n cakes,2,3.3,2,24,12.0
+d food,2,,0,3,1.5
+da pizza zone,2,,0,2,1.0
+dabba meat,2,3.25,2,224,112.0
+dana pani,2,2.8,1,4,2.0
+delhi biryani hut,2,2.7,1,9,4.5
+delhi chaat bhandar,2,,0,1,0.5
+delhi club house,2,4.0,2,497,248.5
+delight express,2,2.9,1,8,4.0
+desi tadka,2,3.0,1,6,3.0
+dev food,2,,0,0,0.0
+dezertfox,2,3.9,2,181,90.5
+dial a cake,2,,0,2,1.0
+dilli bc,2,4.25,2,351,175.5
+dilli light,2,2.6,1,16,8.0
+dilli rasoi,2,3.2,1,31,15.5
+din tai fung,2,4.35,2,997,498.5
+dishoom,2,4.6,2,1269,634.5
+dosa plaza,2,3.2,1,15,7.5
+drifters cafe,2,4.0,2,248,124.0
+drool waffles,2,3.6500000000000004,2,237,118.5
+druk,2,3.4499999999999997,2,75,37.5
+dunkin donuts,2,4.0,2,188,94.0
+d�_vero��lu,2,4.300000000000001,2,283,141.5
+edc mania,2,3.3,1,41,20.5
+effingut brewerkz,2,4.3,2,1906,953.0
+eggers madhouse,2,3.85,2,698,349.0
+embassy,2,3.25,2,832,416.0
+essen foods,2,,0,1,0.5
+evergreen sweets,2,2.7,2,30,15.0
+faaso's,2,3.6,1,34,17.0
+fabulous cake bites,2,3.5,2,67,33.5
+fast trax,2,3.3,2,207,103.5
+fat lulu's,2,3.75,2,319,159.5
+firangi bake,2,,0,0,0.0
+first eat,2,3.8,2,219,109.5
+fish streat,2,3.7,2,483,241.5
+fit bites,2,3.75,2,180,90.0
+flavours,2,3.0999999999999996,2,85,42.5
+flavours kitchen,2,,0,3,1.5
+fluffles - the fluffy waffle co.,2,3.0,2,34,17.0
+food express,2,3.6,1,128,64.0
+food factory,2,3.0,1,15,7.5
+fresh meat co,2,2.9,1,4,2.0
+fresh n refresh,2,3.0999999999999996,2,46,23.0
+frozen factory,2,3.8,2,151,75.5
+garam dharam,2,3.55,2,1805,902.5
+garam masala,2,,0,0,0.0
+garden hut,2,2.9000000000000004,2,21,10.5
+garota de ipanema,2,4.6,2,59,29.5
+ghar ka khana,2,,0,1,0.5
+go kylin,2,3.15,2,90,45.0
+golden bakery,2,,0,2,1.0
+granite city food & brewery,2,4.05,2,628,314.0
+green chilli,2,2.8,1,19,9.5
+green leaf,2,3.25,2,220,110.0
+green restaurant,2,3.6,1,47,23.5
+green valley chinese food,2,,0,0,0.0
+grillz,2,2.35,2,104,52.0
+grover sweets,2,3.1,1,10,5.0
+gulab,2,2.95,2,51,25.5
+gullu's,2,3.0,2,114,57.0
+gung the palace,2,3.95,2,630,315.0
+gupta chat corner,2,3.5,2,143,71.5
+gupta ji ka dhaba,2,2.6,1,49,24.5
+gymkhana,2,4.7,2,328,164.0
+habibi,2,3.4000000000000004,2,330,165.0
+haldiram bhujiawala,2,3.45,2,62,31.0
+halki aanch,2,3.0,2,103,51.5
+harry's bar + cafe,2,3.6500000000000004,2,787,393.5
+hawkers,2,3.05,2,424,212.0
+high on burgers,2,3.35,2,152,76.0
+hornbill,2,3.55,2,156,78.0
+hot & spicy,2,2.9,1,4,2.0
+hot cherries,2,3.6,2,200,100.0
+hot joint fast food,2,2.6,1,61,30.5
+hot stuff,2,3.4,2,119,59.5
+hotel malabar,2,3.3,2,153,76.5
+hunger strike,2,3.5,2,162,81.0
+hunger's hub,2,3.1,1,16,8.0
+hungry - i,2,3.1500000000000004,2,457,228.5
+hungry minister,2,3.5,2,176,88.0
+hurry's paratha,2,3.5,2,92,46.0
+hwealthcafe,2,3.8,2,252,126.0
+hyderabad house,2,3.1,2,74,37.0
+ichiban,2,4.1,2,1533,766.5
+imly,2,3.9,2,1689,844.5
+imperfecto,2,3.55,2,2546,1273.0
+invitation,2,3.6,1,460,230.0
+italiano,2,3.3,2,674,337.0
+jack po!tato's,2,3.4,2,52,26.0
+jahangeer foods,2,3.25,2,188,94.0
+jain restaurant,2,3.0,1,7,3.5
+joey's pizza,2,4.25,2,7807,3903.5
+jsb evergreen snack & sweets,2,3.1500000000000004,2,88,44.0
+juice lounge,2,3.4,1,26,13.0
+jyoti sweets,2,,0,0,0.0
+kake da dhaba,2,,0,2,1.0
+kake di hatti,2,3.55,2,678,339.0
+kamal's,2,3.25,2,389,194.5
+kamboj's,2,2.5999999999999996,2,315,157.5
+kanha sweets,2,3.4499999999999997,2,164,82.0
+kati roll cottage,2,3.6,2,53,26.5
+kaveri restaurant and caterers,2,3.7,2,472,236.0
+kc bakers,2,3.2,1,14,7.0
+kebab gali,2,3.9,2,544,272.0
+kesarwa bakez,2,,0,3,1.5
+khalsa veg corner,2,3.25,2,32,16.0
+khan chicken biryani,2,2.9,2,23,11.5
+khana khazana,2,3.7,1,281,140.5
+khidmat,2,3.5,2,741,370.5
+kitchen king,2,2.6,1,55,27.5
+kolkata biryani house,2,3.0999999999999996,2,513,256.5
+kolkata hot kathi roll,2,2.95,2,56,28.0
+kolkata kathi roll,2,3.1,2,106,53.0
+konetto pizza,2,3.5,1,32,16.0
+koyla kebab,2,3.35,2,141,70.5
+kulcha king,2,3.8,1,170,85.0
+kumar pastry shop,2,3.25,2,79,39.5
+la americana,2,3.6500000000000004,2,180,90.0
+lasha chinese food,2,,0,3,1.5
+laxmi ice cream,2,3.55,2,118,59.0
+lazeez restaurant,2,3.0,1,12,6.0
+le chef,2,3.15,2,140,70.0
+let's noodle,2,2.6,1,182,91.0
+liquid,2,3.6,2,35,17.5
+litti.in,2,3.4,2,312,156.0
+little italy,2,3.55,2,227,113.5
+los agaves,2,4.1,1,160,80.0
+made in punjab,2,4.05,2,1917,958.5
+madhuvan chinese fast food,2,2.6,2,84,42.0
+madras coffee house,2,3.0,1,5,2.5
+madras dosa & chinese,2,2.7,1,91,45.5
+maggi point,2,,0,2,1.0
+magic masala,2,3.0,1,12,6.0
+mahi rasoi,2,2.6,1,34,17.0
+manohar bikkaneri,2,3.7,2,145,72.5
+manohar dairy and restaurant,2,4.25,2,481,240.5
+matchbox,2,4.4,2,1214,607.0
+mellow mushroom,2,4.25,2,625,312.5
+metro dhaba,2,3.8,1,419,209.5
+metro fast food,2,2.6500000000000004,2,43,21.5
+miam,2,3.55,2,55,27.5
+midnight hunger,2,3.45,2,55,27.5
+mirchievous,2,3.5,2,50,25.0
+mithaas,2,3.05,2,205,102.5
+mithaas sweets,2,2.9000000000000004,2,56,28.0
+mitthu tikki wala,2,3.3,2,67,33.5
+mogambo kitchen,2,3.1,1,9,4.5
+moksha,2,3.45,2,164,82.0
+mom's kitchen,2,3.5,1,28,14.0
+momos house,2,3.0999999999999996,2,37,18.5
+moon bite,2,3.2,2,190,95.0
+mosaic - country inn & suites by carlson,2,3.45,2,56,28.0
+mother's kitchen,2,2.9,1,6,3.0
+moti mahal delux- legendary culinary,2,3.6,2,249,124.5
+mr. baker's,2,3.0,1,23,11.5
+mr. momo,2,2.7,1,19,9.5
+mr.d - deliciousness delivered,2,3.4,2,515,257.5
+muffins,2,2.7,2,122,61.0
+munch nation,2,3.9,2,823,411.5
+murliwala bakers,2,,0,0,0.0
+mysore cafe,2,3.6,2,291,145.5
+nagpal's,2,3.45,2,166,83.0
+nanking,2,3.6500000000000004,2,569,284.5
+natural ice cream,2,4.5,2,732,366.0
+naturals ice cream,2,4.800000000000001,2,3094,1547.0
+nawabi mughlai zaika,2,3.25,2,53,26.5
+nazeer delicacies,2,3.3,2,184,92.0
+new kadimi,2,2.9,2,252,126.0
+new punjabi khana,2,3.5,2,112,56.0
+new town cafe - park plaza,2,3.9,2,404,202.0
+new zaika,2,2.75,2,45,22.5
+night food delivery,2,2.7,1,7,3.5
+night food xprs,2,2.7,2,127,63.5
+night munchers,2,,0,1,0.5
+nooba,2,3.7,2,481,240.5
+nutritious nation,2,3.55,2,416,208.0
+oberoi biryani,2,2.75,2,225,112.5
+oberoi's,2,3.4000000000000004,2,83,41.5
+ocd - online cake delivery,2,,0,2,1.0
+oh buoy,2,3.3499999999999996,2,105,52.5
+oh! calcutta,2,4.1,2,1999,999.5
+olive bistro,2,4.15,2,3708,1854.0
+organic express,2,3.2,2,27,13.5
+otik cake shop,2,3.65,2,271,135.5
+out of the box,2,3.85,2,4900,2450.0
+paapi paet,2,3.45,2,318,159.0
+pandey chinese hut,2,2.7,2,50,25.0
+pandit ji ki apni rasoi,2,2.4,1,6,3.0
+papa buns,2,3.6,1,26,13.0
+papa veg chinese food,2,3.3499999999999996,2,62,31.0
+paradise,2,3.7,2,1374,687.0
+paramjeet machi wala,2,3.5,2,152,76.0
+pasta hub,2,3.05,2,23,11.5
+pasta hut,2,3.4,2,116,58.0
+pastry palace,2,3.2,1,13,6.5
+patiala shahi,2,3.45,2,196,98.0
+pebble street,2,3.95,2,1703,851.5
+perch wine & coffee bar,2,4.25,2,665,332.5
+perfect bake,2,3.55,2,165,82.5
+pho king awesome,2,4.1,1,254,127.0
+pitstop,2,3.3,1,87,43.5
+pizza day,2,,0,4,2.0
+pizza diet,2,2.75,2,35,17.5
+pizza king,2,,0,1,0.5
+pizza yum,2,2.9000000000000004,2,32,16.0
+prince chaat corner,2,3.45,2,96,48.0
+puja sandwich house,2,2.7,1,17,8.5
+punjabee's darbar,2,3.15,2,53,26.5
+punjabi chicken,2,,0,3,1.5
+qureshi kabab corner,2,3.65,2,81,40.5
+raasta,2,3.8499999999999996,2,2943,1471.5
+raj rasoi,2,3.3,1,76,38.0
+raj restaurant,2,2.75,2,103,51.5
+rajdhani restaurant,2,,0,0,0.0
+rajshree,2,3.2,2,27,13.5
+ram chinese food,2,3.0,2,32,16.0
+ramesh vaishno dhaba,2,3.1,2,48,24.0
+rasoi,2,3.0,1,7,3.5
+rasoi - the indian zaika,2,,0,2,1.0
+red mango,2,3.6500000000000004,2,550,275.0
+reena restaurant,2,3.1,2,66,33.0
+relax xpress,2,3.2,2,100,50.0
+rhinehart's oyster bar,2,4.0,2,782,391.0
+riyaz chicken corner,2,3.4,1,75,37.5
+roll corner,2,3.3,1,14,7.0
+rolling beans,2,2.8,2,14,7.0
+romi da dhaba,2,3.1500000000000004,2,156,78.0
+roti aur boti,2,3.35,2,56,28.0
+royal spice,2,,0,1,0.5
+royale bakers,2,2.8,1,18,9.0
+sadda adda,2,3.5,1,24,12.0
+sagar dhaba,2,3.1,1,29,14.5
+salt,2,4.25,2,1579,789.5
+san carlo,2,4.25,2,893,446.5
+sandwich king,2,3.65,2,314,157.0
+say cheese,2,2.7,2,192,96.0
+sbarro,2,3.4,2,1408,704.0
+senorita's,2,3.7,1,60,30.0
+sethi's the cake shop,2,3.3499999999999996,2,166,83.0
+shahi chicken corner,2,,0,1,0.5
+shake square,2,3.6500000000000004,2,1594,797.0
+shalimar vyanjan,2,3.0,1,9,4.5
+shamji sweets,2,3.05,2,41,20.5
+shankar fast food,2,2.95,2,89,44.5
+shawarma king's,2,3.4000000000000004,2,143,71.5
+sher-e-punjab,2,3.0,1,5,2.5
+shree durga dosa,2,3.05,2,62,31.0
+shri ram restaurant,2,2.85,2,98,49.0
+shyam sweets,2,3.4499999999999997,2,209,104.5
+sibang bakery,2,3.6999999999999997,2,240,120.0
+silantro fil-mex,2,4.85,2,1364,682.0
+singh chicken,2,,0,3,1.5
+singz,2,2.7,2,103,51.5
+smaaash,2,3.95,2,743,371.5
+smoke house deli,2,4.05,2,2292,1146.0
+snack junction,2,3.1,2,37,18.5
+snack shack,2,2.7,1,15,7.5
+snacks point,2,2.9,1,5,2.5
+sonya bakery cafe,2,3.4,2,54,27.0
+south cafe,2,3.5,1,96,48.0
+south indian cafe,2,3.0,2,60,30.0
+south indian corner,2,3.4,2,89,44.5
+soya bite's,2,,0,2,1.0
+spanish delights,2,3.3,2,33,16.5
+special chicken biryani,2,,0,1,0.5
+spice route,2,3.5,2,319,159.5
+spiceklub,2,4.300000000000001,2,3651,1825.5
+spooky sky,2,3.45,2,82,41.0
+standard sweets,2,3.6,1,32,16.0
+stop my starvation,2,4.3,2,209,104.5
+street cafe,2,,0,0,0.0
+sumo sushi,2,3.95,2,91,45.5
+super snacks,2,3.1,1,44,22.0
+suruchi,2,3.5999999999999996,2,836,418.0
+syall kotian da dhaba,2,3.0,1,20,10.0
+tamura,2,3.4,2,182,91.0
+tandoori junction,2,2.4,1,13,6.5
+tandoori tadka,2,3.3,1,18,9.0
+taste of china,2,3.75,2,472,236.0
+taste of india,2,4.2,1,186,93.0
+tea trails,2,3.7,1,58,29.0
+teddy boy,2,3.75,2,1527,763.5
+the artful baker,2,4.0,1,220,110.0
+the bake studio,2,3.35,2,98,49.0
+the barbeque company,2,4.0,2,869,434.5
+the belgian fries company,2,3.7,1,32,16.0
+the big chill cakery,2,4.45,2,1059,529.5
+the big scoop,2,,0,0,0.0
+the blue tandoor,2,2.75,2,59,29.5
+the breakfast club,2,4.0,2,502,251.0
+the cafe,2,4.35,2,590,295.0
+the cake shop,2,3.3,1,44,22.0
+the chatter house,2,4.1,2,2136,1068.0
+the cheesecake factory,2,4.65,2,3010,1505.0
+the chef,2,2.95,2,31,15.5
+the china town,2,3.4,1,27,13.5
+the chocolate room,2,3.5,2,214,107.0
+the crab shack,2,3.9499999999999997,2,1112,556.0
+the creamery,2,4.05,2,415,207.5
+the culinary pitaara,2,3.5,2,102,51.0
+the dosa king,2,3.05,2,84,42.0
+the flying saucer cafe,2,4.1,2,3145,1572.5
+the great kabab factory,2,3.5,2,1038,519.0
+the junkyard cafe,2,3.8499999999999996,2,1765,882.5
+the kitchen,2,2.95,2,67,33.5
+the mad teapot/the wishing chair,2,4.25,2,334,167.0
+the manhattan fish market,2,4.0,2,376,188.0
+the mirch masala,2,3.1,2,29,14.5
+the national,2,4.15,2,677,338.5
+the night owl,2,2.8,1,52,26.0
+the pint room,2,3.7,2,203,101.5
+the pirates of china town,2,3.2,1,17,8.5
+the roll van,2,2.95,2,9,4.5
+the square meal,2,,0,1,0.5
+the tandoor,2,3.0,2,166,83.0
+the taste,2,3.05,2,11,5.5
+theos,2,3.8,2,529,264.5
+timboo cafe,2,4.2,2,213,106.5
+time to tea,2,3.0999999999999996,2,71,35.5
+tipu sultan,2,3.85,2,427,213.5
+town hall,2,3.65,2,1199,599.5
+truffles,2,3.95,2,9682,4841.0
+twigly,2,4.55,2,471,235.5
+twisted tacos,2,3.5999999999999996,2,242,121.0
+u like,2,3.0,1,19,9.5
+underdoggs sports bar & grill,2,4.35,2,346,173.0
+urban dhaba,2,2.85,2,51,25.5
+vadapav 'n' frankie,2,3.0,1,5,2.5
+vadapav junction,2,3.45,2,62,31.0
+vaishno punjabi dhaba,2,3.25,2,82,41.0
+vaishno rasoi,2,2.6,1,26,13.0
+wagh bakri tea lounge,2,3.6,2,102,51.0
+wai yu mun ching,2,3.55,2,433,216.5
+weird time food,2,3.35,2,56,28.0
+wendy's,2,3.8,2,814,407.0
+whatslife.in,2,,0,0,0.0
+wheelyz,2,2.85,2,73,36.5
+whipped,2,4.2,2,1497,748.5
+wild chef house,2,3.1,1,14,7.0
+wok in the clouds,2,3.75,2,1368,684.0
+wood box cafe,2,3.9499999999999997,2,3449,1724.5
+wtf - world's tastiest food,2,2.4,2,26,13.0
+yadav sweets,2,,0,2,1.0
+yo! dimsum,2,3.0,1,11,5.5
+yomo-your only momo outlet,2,3.0,2,11,5.5
+yumm biryani,2,3.2,2,187,93.5
+zaaika junction,2,2.85,2,81,40.5
+zaika kathi rolls,2,3.0,1,16,8.0
+zasty,2,3.5,2,80,40.0
+zooby's kitchen,2,3.15,2,52,26.0

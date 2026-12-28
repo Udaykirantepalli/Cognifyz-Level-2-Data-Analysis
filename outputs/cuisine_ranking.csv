@@ -1,0 +1,166 @@
+combination,restaurants,rated,mean_rating
+"european, mediterranean, north indian",8,8,4.5875
+"bar food, brazilian",6,5,4.46
+burger,6,6,4.45
+modern indian,11,11,4.345454545454545
+indian,18,18,4.25
+brazilian,9,7,4.242857142857143
+international,6,6,4.233333333333333
+"italian, pizza, sandwich",5,5,4.220000000000001
+steak,7,7,4.185714285714286
+french,7,7,4.185714285714286
+"pizza, sandwich",5,5,4.14
+seafood,14,14,4.114285714285715
+"cafe, continental, italian",18,18,4.111111111111111
+thai,16,16,4.1
+"cafe, italian, pizza",7,7,4.1
+"american, burger",16,16,4.06875
+"japanese, sushi",20,20,4.0600000000000005
+"cafe, european",7,7,4.057142857142857
+"asian, chinese, japanese, thai",5,5,4.040000000000001
+"chinese, italian, mexican, north indian",7,7,4.0285714285714285
+"bakery, cafe, desserts",11,11,4.027272727272727
+"asian, thai",5,5,4.0
+bbq,9,9,3.9777777777777774
+"cafe, desserts",12,11,3.972727272727273
+italian,54,50,3.95
+"cafe, italian",13,12,3.9333333333333336
+american,31,29,3.920689655172414
+"american, continental",5,5,3.9200000000000004
+"biryani, hyderabadi, north indian",6,6,3.9166666666666665
+asian,18,15,3.9066666666666667
+"cafe, continental",13,12,3.8666666666666667
+european,7,6,3.8666666666666667
+mexican,36,34,3.85
+"american, continental, italian",6,5,3.84
+"american, seafood, steak",8,8,3.8375000000000004
+"cafe, chinese, continental, italian",9,9,3.8333333333333335
+"american, tex-mex",6,6,3.8333333333333335
+"american, steak",5,5,3.8200000000000003
+"american, breakfast",7,7,3.814285714285714
+"asian, chinese, thai",19,19,3.7736842105263158
+"cafe, tea",21,19,3.7684210526315787
+"asian, continental, italian, north indian",7,7,3.757142857142857
+japanese,17,16,3.75625
+continental,21,20,3.745
+"italian, pizza",43,42,3.738095238095238
+"bakery, cafe",19,16,3.7375
+"continental, european",7,7,3.7285714285714286
+"japanese, steak, sushi",8,8,3.725
+"asian, chinese",14,13,3.723076923076923
+korean,6,6,3.716666666666667
+"healthy food, salad",8,8,3.7
+"continental, italian, north indian",32,29,3.682758620689655
+"chinese, continental",5,5,3.6799999999999997
+"chinese, japanese, thai",11,11,3.6727272727272724
+"finger food, italian, north indian",8,8,3.6624999999999996
+"beverages, desserts",16,12,3.641666666666667
+"continental, healthy food",10,10,3.6399999999999997
+"cafe, fast food",19,18,3.638888888888889
+"burger, desserts, fast food",22,19,3.6315789473684212
+"chinese, north indian, thai",8,8,3.625
+"cafe, chinese, north indian",14,14,3.6214285714285714
+bengali,5,5,3.62
+"cafe, chinese, continental, north indian",7,7,3.6142857142857143
+"chinese, continental, italian, north indian",37,37,3.6054054054054054
+"asian, continental, north indian",19,19,3.6
+"european, north indian",7,7,3.6
+desserts,53,40,3.5975
+"chinese, continental, north indian, thai",9,9,3.5888888888888886
+"desserts, fast food",10,8,3.5875
+"continental, italian",19,19,3.5842105263157893
+"asian, chinese, japanese, malaysian, thai, vietnamese",5,5,3.5799999999999996
+"continental, north indian",41,38,3.5763157894736843
+"chinese, seafood",5,5,3.56
+"chinese, fast food, italian, north indian",12,12,3.5583333333333336
+"beverages, chinese, desserts, fast food, mithai, north indian, south indian, street food",8,7,3.557142857142857
+"chinese, italian, mughlai, north indian",7,7,3.557142857142857
+"european, italian",6,6,3.5500000000000003
+"cafe, chinese, italian",7,6,3.533333333333333
+maharashtrian,6,6,3.533333333333333
+"biryani, hyderabadi",8,7,3.5285714285714285
+lebanese,9,9,3.522222222222222
+"chinese, italian, north indian",33,29,3.5172413793103448
+"chinese, thai",54,51,3.5137254901960784
+"biryani, mughlai, north indian",14,14,3.507142857142857
+"cafe, fast food, north indian",5,5,3.5
+"biryani, chinese, fast food, north indian",6,6,3.5
+"chinese, north indian, street food",11,9,3.488888888888889
+"fast food, italian",17,12,3.483333333333333
+"chinese, desserts, fast food, mithai, north indian, south indian, street food",15,15,3.48
+"bakery, desserts, fast food",69,66,3.4727272727272727
+"chinese, seafood, thai",6,6,3.466666666666667
+"chinese, continental, mughlai, north indian",14,13,3.4538461538461536
+pizza,53,34,3.4411764705882355
+"burger, fast food",99,95,3.441052631578947
+beverages,54,39,3.4384615384615382
+ice cream,74,45,3.4377777777777774
+"desserts, ice cream",109,92,3.4347826086956523
+cafe,299,252,3.43015873015873
+"bakery, desserts",182,127,3.410236220472441
+"chinese, continental, north indian",107,95,3.4084210526315792
+"biryani, mughlai",25,16,3.40625
+healthy food,15,12,3.391666666666667
+street food,149,95,3.390526315789474
+"chinese, mughlai, north indian, south indian",9,9,3.388888888888889
+"american, fast food",22,22,3.3863636363636362
+"fast food, south indian",11,9,3.3666666666666667
+"cafe, chinese, fast food",5,5,3.3600000000000003
+mughlai,103,48,3.3562499999999997
+"continental, european, north indian",7,7,3.3428571428571425
+"bakery, chinese, fast food",12,10,3.34
+kashmiri,8,6,3.3333333333333335
+"american, burger, fast food",15,14,3.3214285714285716
+"chinese, continental, fast food, north indian",6,6,3.3166666666666664
+"beverages, fast food",59,42,3.2952380952380955
+fast food,354,228,3.289035087719298
+"mughlai, north indian",395,332,3.2840361445783133
+biryani,54,23,3.282608695652174
+"bakery, fast food",117,86,3.281395348837209
+"north indian, street food",34,28,3.2785714285714285
+south indian,112,81,3.2777777777777777
+finger food,49,43,3.276744186046512
+"fast food, street food",27,16,3.2625
+"chinese, fast food, italian",5,5,3.2600000000000002
+"chinese, finger food, north indian",7,6,3.233333333333333
+chinese,354,224,3.227232142857143
+bakery,218,130,3.226923076923077
+"fast food, north indian",120,90,3.204444444444444
+"mithai, south indian, street food",10,6,3.1999999999999997
+"cafe, chinese",7,7,3.1999999999999997
+"bengali, north indian",10,7,3.185714285714286
+"mithai, north indian, south indian, street food",12,11,3.1818181818181817
+north indian,936,492,3.1815040650406505
+"chinese, mughlai",9,6,3.1666666666666665
+"chinese, mithai, north indian, street food",7,7,3.1571428571428575
+"chinese, tibetan",18,14,3.15
+"mithai, street food",134,81,3.1481481481481484
+"chinese, north indian, south indian",137,97,3.1453608247422684
+"fast food, mughlai, north indian",8,8,3.1375
+mithai,71,37,3.1216216216216215
+"fast food, north indian, raw meats",57,48,3.1125000000000003
+"chinese, north indian",616,462,3.1112554112554114
+"chinese, fast food, north indian, south indian",31,26,3.1076923076923078
+"fast food, italian, pizza",41,39,3.1076923076923078
+"chinese, mughlai, north indian",306,258,3.1073643410852716
+"chinese, fast food, north indian",102,87,3.095402298850575
+"north indian, south indian",54,36,3.088888888888889
+"chinese, fast food",159,107,3.0757009345794395
+"biryani, north indian",33,26,3.0576923076923075
+"chinese, mithai, north indian, south indian, street food",16,15,3.0533333333333332
+"mithai, north indian",10,6,3.0500000000000003
+"chinese, fast food, mithai, north indian, south indian, street food",9,9,3.033333333333333
+"chinese, south indian",45,33,3.033333333333333
+"fast food, pizza",142,121,3.030578512396694
+"fast food, north indian, south indian",17,13,3.023076923076923
+"american, fast food, healthy food, salad",63,61,3.00327868852459
+"fast food, tea",9,6,3.0
+"fast food, raw meats",45,27,2.988888888888889
+"desserts, street food",10,8,2.9875
+"chinese, fast food, south indian",10,5,2.98
+"chinese, mithai, north indian, south indian",9,9,2.9444444444444446
+"mithai, north indian, street food",14,9,2.9444444444444446
+"chinese, fast food, north indian, south indian, street food",5,5,2.94
+"chinese, fast food, mughlai, north indian",10,9,2.8666666666666667
+"chinese, north indian, south indian, street food",5,5,2.8
+"bakery, italian, pizza",8,8,2.6625

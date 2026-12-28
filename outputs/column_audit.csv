@@ -1,0 +1,22 @@
+column,dtype,missing
+Restaurant ID,int64,0
+Restaurant Name,str,0
+Country Code,int64,0
+City,str,0
+Address,str,0
+Locality,str,0
+Locality Verbose,str,0
+Longitude,float64,0
+Latitude,float64,0
+Cuisines,str,9
+Average Cost for two,int64,0
+Currency,str,0
+Has Table booking,str,0
+Has Online delivery,str,0
+Is delivering now,str,0
+Switch to order menu,str,0
+Price range,int64,0
+Aggregate rating,float64,0
+Rating color,str,0
+Rating text,str,0
+Votes,int64,0

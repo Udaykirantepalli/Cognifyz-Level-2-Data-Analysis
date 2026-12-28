@@ -1,0 +1,9 @@
+metric,value
+input_rows,9551.0
+exact_duplicates,0.0
+unrated_or_invalid,2148.0
+invalid_coordinates,497.0
+missing_cuisines,9.0
+clean_rows,9551.0
+mean_rating,3.440024314467108
+mean_votes,156.909747670401
